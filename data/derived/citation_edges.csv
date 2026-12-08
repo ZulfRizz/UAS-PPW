@@ -1,0 +1,70 @@
+src_pid,src_title,dst_pid,dst_title,dst_year
+P008,Stress detection system for social media users,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P012,Identification and Analysis of Emotions from the Text for Stress Detection,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P014,Human Stress Detection on Twitter: A Hybrid Approach using LSTM and Natural Language Processing,P005,Stress Detection from Social Media Articles: New Dataset Benchmark and Analytical Study,2022
+P018,Postgraduate psychological stress detection from social media using BERT-Fused model,P019,Calibration of Transformer-Based Models for Identifying Stress and Depression in Social Media,2024
+P022,Intent aware data augmentation by leveraging generative AI for stress detection in social media texts,P008,Stress detection system for social media users,2022
+P022,Intent aware data augmentation by leveraging generative AI for stress detection in social media texts,P011,Contrastive Learning of Stress-specific Word Embedding for Social Media based Stress Detection,2023
+P022,Intent aware data augmentation by leveraging generative AI for stress detection in social media texts,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,2023
+P022,Intent aware data augmentation by leveraging generative AI for stress detection in social media texts,P019,Calibration of Transformer-Based Models for Identifying Stress and Depression in Social Media,2024
+P028,Evaluating the Influence of Text Representation techniques on Diverse Machine Learning Algorithms for Stress Detection in Social media users,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P030,Stress Detection Using Machine Learning and NLP Over Social Interactions,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P031,EST: Integrating Explainable AI and Semi-Supervised Ensemble Learning for Social Media Stress Detection,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,2023
+P031,EST: Integrating Explainable AI and Semi-Supervised Ensemble Learning for Social Media Stress Detection,P017,Toward explainable AI (XAI) for mental health detection based on language behavior,2023
+P031,EST: Integrating Explainable AI and Semi-Supervised Ensemble Learning for Social Media Stress Detection,P019,Calibration of Transformer-Based Models for Identifying Stress and Depression in Social Media,2024
+P031,EST: Integrating Explainable AI and Semi-Supervised Ensemble Learning for Social Media Stress Detection,P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,2024
+P034,Predictive Insights into LGBTQ+ Minority Stress: A Transductive Exploration of Social Media Discourse,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P034,Predictive Insights into LGBTQ+ Minority Stress: A Transductive Exploration of Social Media Discourse,P003,Investigations in Psychological Stress Detection from Social Media Text using Deep Architectures,2022
+P035,Psychological Distress Detection and Classification,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P039,Ensemble Learning Techniques for Classifying Stressed and Unstressed Textual Data,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,P008,Stress detection system for social media users,2022
+P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,2023
+P044,Early Detection of Stress and Anxiety Using NLP and Machine Learning on Social Media Data,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,2023
+P044,Early Detection of Stress and Anxiety Using NLP and Machine Learning on Social Media Data,P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,2024
+P046,Advancing minority stress detection with transformers: insights from the social media datasets,P003,Investigations in Psychological Stress Detection from Social Media Text using Deep Architectures,2022
+P046,Advancing minority stress detection with transformers: insights from the social media datasets,P034,Predictive Insights into LGBTQ+ Minority Stress: A Transductive Exploration of Social Media Discourse,2024
+P048,Employing Machine Learning and Deep Learning Models for Mental Illness Detection,P045,Trade-offs between machine learning and deep learning for mental illness detection on social media,2025
+P049,Utilizing Deep Learning Methods for Stress Detection in Social Media Platform,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P049,Utilizing Deep Learning Methods for Stress Detection in Social Media Platform,P008,Stress detection system for social media users,2022
+P049,Utilizing Deep Learning Methods for Stress Detection in Social Media Platform,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,2023
+P054,Lightweight advanced deep-learning models for stress detection on social media,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P054,Lightweight advanced deep-learning models for stress detection on social media,P003,Investigations in Psychological Stress Detection from Social Media Text using Deep Architectures,2022
+P054,Lightweight advanced deep-learning models for stress detection on social media,P008,Stress detection system for social media users,2022
+P054,Lightweight advanced deep-learning models for stress detection on social media,P010,A Cyber-Physical Fusion System for Stress Detection Using Multimodal and Social Media Data,2022
+P054,Lightweight advanced deep-learning models for stress detection on social media,P011,Contrastive Learning of Stress-specific Word Embedding for Social Media based Stress Detection,2023
+P054,Lightweight advanced deep-learning models for stress detection on social media,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,2023
+P055,Stress Detection from Social Media Data using Machine Learning Algorithms,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,2023
+P056,Stress Detection Using Natural Language Processing and Machine Learning Over Social Interaction,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P056,Stress Detection Using Natural Language Processing and Machine Learning Over Social Interaction,P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,2024
+P057,Contextual Stress Detection in Social Media Using Transformer-Based Language Models,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P062,Automatic Stress Detection From Code-Mixed Tamil-English Social Media Posts Using Deep Learning Models,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P062,Automatic Stress Detection From Code-Mixed Tamil-English Social Media Posts Using Deep Learning Models,P046,Advancing minority stress detection with transformers: insights from the social media datasets,2025
+P069,Multiclass Mental Disorder Detection from Social Media Using BERT and Hybrid Data Balancing,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,2023
+P069,Multiclass Mental Disorder Detection from Social Media Using BERT and Hybrid Data Balancing,P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,2024
+P070,Leveraging Natural Language Processing and Machine Learning for Stress Identification in Social Interactions,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P070,Leveraging Natural Language Processing and Machine Learning for Stress Identification in Social Interactions,P003,Investigations in Psychological Stress Detection from Social Media Text using Deep Architectures,2022
+P070,Leveraging Natural Language Processing and Machine Learning for Stress Identification in Social Interactions,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,2023
+P073,A Novel Genetic Algorithm and TransSVM-Based Approach for Stress Detection in Social Network Messages,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P073,A Novel Genetic Algorithm and TransSVM-Based Approach for Stress Detection in Social Network Messages,P018,Postgraduate psychological stress detection from social media using BERT-Fused model,2024
+P076,A hybrid explainable machine learning and transformer-based framework for psychological stress detection in women’s social media narratives,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P076,A hybrid explainable machine learning and transformer-based framework for psychological stress detection in women’s social media narratives,P005,Stress Detection from Social Media Articles: New Dataset Benchmark and Analytical Study,2022
+P076,A hybrid explainable machine learning and transformer-based framework for psychological stress detection in women’s social media narratives,P010,A Cyber-Physical Fusion System for Stress Detection Using Multimodal and Social Media Data,2022
+P076,A hybrid explainable machine learning and transformer-based framework for psychological stress detection in women’s social media narratives,P019,Calibration of Transformer-Based Models for Identifying Stress and Depression in Social Media,2024
+P076,A hybrid explainable machine learning and transformer-based framework for psychological stress detection in women’s social media narratives,P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,2024
+P081,ADAPT-MIND: A Cross-Domain Deep Learning Framework for Mental Health Signal Detection in Shakespearean and Social Media Texts,P045,Trade-offs between machine learning and deep learning for mental illness detection on social media,2025
+P081,ADAPT-MIND: A Cross-Domain Deep Learning Framework for Mental Health Signal Detection in Shakespearean and Social Media Texts,P051,Deep Learning for Detecting Mental Disorder from User Content on Social Media,2025
+P081,ADAPT-MIND: A Cross-Domain Deep Learning Framework for Mental Health Signal Detection in Shakespearean and Social Media Texts,P054,Lightweight advanced deep-learning models for stress detection on social media,2025
+P082,Stress Detection Using Machine Learning and NLP Over Social Interactions,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P086,Binary Stress Classification in Social Media Text,P002,Stress detection using natural language processing and machine learning over social interactions,2022
+P086,Binary Stress Classification in Social Media Text,P005,Stress Detection from Social Media Articles: New Dataset Benchmark and Analytical Study,2022
+P086,Binary Stress Classification in Social Media Text,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,2023
+P096,Hybrid Deep Learning Approaches for Social Media-Based Mental Health Detection,P015,Harnessing Linguistic Markers for Early Mental Health Detection via Social Media,2023
+P097,Social Media and Stress Detection: A Machine Learning Approach,P005,Stress Detection from Social Media Articles: New Dataset Benchmark and Analytical Study,2022
+P097,Social Media and Stress Detection: A Machine Learning Approach,P008,Stress detection system for social media users,2022
+P097,Social Media and Stress Detection: A Machine Learning Approach,P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,2024
+P104,Explainable AI for Early Detection of Mental Health Disorders Using Social Media Data: A Hybrid Deep Learning Approach with Clinician-in-the-Loop Validation,P017,Toward explainable AI (XAI) for mental health detection based on language behavior,2023
+P107,From Text to Multimodal Signals: A Comprehensive Review of Transformer-Based Stress Detection Models,P019,Calibration of Transformer-Based Models for Identifying Stress and Depression in Social Media,2024
+P107,From Text to Multimodal Signals: A Comprehensive Review of Transformer-Based Stress Detection Models,P054,Lightweight advanced deep-learning models for stress detection on social media,2025
+P109,Risk-Aware Calibration and Interpretable Baselines for Mental Health Text Classification,P032,Enhancing Mental Health Detection via Machine Learning: A Sentiment Analysis Technique Utilizing Social Media Data,2024
+P116,A cloud-based two-layer text classification framework for mental health screening with sarcasm and emoji-aware sentiment analysis,P002,Stress detection using natural language processing and machine learning over social interactions,2022

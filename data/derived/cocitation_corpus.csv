@@ -1,0 +1,42 @@
+pid_a,title_a,pid_b,title_b,count
+P002,Stress detection using natural language processing and machine learning over social interactions,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,5
+P008,Stress detection system for social media users,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,4
+P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,3
+P002,Stress detection using natural language processing and machine learning over social interactions,P003,Investigations in Psychological Stress Detection from Social Media Text using Deep Architectures,3
+P002,Stress detection using natural language processing and machine learning over social interactions,P008,Stress detection system for social media users,3
+P008,Stress detection system for social media users,P011,Contrastive Learning of Stress-specific Word Embedding for Social Media based Stress Detection,2
+P011,Contrastive Learning of Stress-specific Word Embedding for Social Media based Stress Detection,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,2
+P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,P019,Calibration of Transformer-Based Models for Identifying Stress and Depression in Social Media,2
+P019,Calibration of Transformer-Based Models for Identifying Stress and Depression in Social Media,P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,2
+P002,Stress detection using natural language processing and machine learning over social interactions,P010,A Cyber-Physical Fusion System for Stress Detection Using Multimodal and Social Media Data,2
+P003,Investigations in Psychological Stress Detection from Social Media Text using Deep Architectures,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,2
+P002,Stress detection using natural language processing and machine learning over social interactions,P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,2
+P002,Stress detection using natural language processing and machine learning over social interactions,P005,Stress Detection from Social Media Articles: New Dataset Benchmark and Analytical Study,2
+P005,Stress Detection from Social Media Articles: New Dataset Benchmark and Analytical Study,P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,2
+P008,Stress detection system for social media users,P019,Calibration of Transformer-Based Models for Identifying Stress and Depression in Social Media,1
+P011,Contrastive Learning of Stress-specific Word Embedding for Social Media based Stress Detection,P019,Calibration of Transformer-Based Models for Identifying Stress and Depression in Social Media,1
+P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,P017,Toward explainable AI (XAI) for mental health detection based on language behavior,1
+P017,Toward explainable AI (XAI) for mental health detection based on language behavior,P019,Calibration of Transformer-Based Models for Identifying Stress and Depression in Social Media,1
+P017,Toward explainable AI (XAI) for mental health detection based on language behavior,P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,1
+P003,Investigations in Psychological Stress Detection from Social Media Text using Deep Architectures,P034,Predictive Insights into LGBTQ+ Minority Stress: A Transductive Exploration of Social Media Discourse,1
+P002,Stress detection using natural language processing and machine learning over social interactions,P011,Contrastive Learning of Stress-specific Word Embedding for Social Media based Stress Detection,1
+P003,Investigations in Psychological Stress Detection from Social Media Text using Deep Architectures,P008,Stress detection system for social media users,1
+P003,Investigations in Psychological Stress Detection from Social Media Text using Deep Architectures,P010,A Cyber-Physical Fusion System for Stress Detection Using Multimodal and Social Media Data,1
+P003,Investigations in Psychological Stress Detection from Social Media Text using Deep Architectures,P011,Contrastive Learning of Stress-specific Word Embedding for Social Media based Stress Detection,1
+P008,Stress detection system for social media users,P010,A Cyber-Physical Fusion System for Stress Detection Using Multimodal and Social Media Data,1
+P010,A Cyber-Physical Fusion System for Stress Detection Using Multimodal and Social Media Data,P011,Contrastive Learning of Stress-specific Word Embedding for Social Media based Stress Detection,1
+P010,A Cyber-Physical Fusion System for Stress Detection Using Multimodal and Social Media Data,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,1
+P002,Stress detection using natural language processing and machine learning over social interactions,P046,Advancing minority stress detection with transformers: insights from the social media datasets,1
+P002,Stress detection using natural language processing and machine learning over social interactions,P018,Postgraduate psychological stress detection from social media using BERT-Fused model,1
+P002,Stress detection using natural language processing and machine learning over social interactions,P019,Calibration of Transformer-Based Models for Identifying Stress and Depression in Social Media,1
+P005,Stress Detection from Social Media Articles: New Dataset Benchmark and Analytical Study,P010,A Cyber-Physical Fusion System for Stress Detection Using Multimodal and Social Media Data,1
+P005,Stress Detection from Social Media Articles: New Dataset Benchmark and Analytical Study,P019,Calibration of Transformer-Based Models for Identifying Stress and Depression in Social Media,1
+P010,A Cyber-Physical Fusion System for Stress Detection Using Multimodal and Social Media Data,P019,Calibration of Transformer-Based Models for Identifying Stress and Depression in Social Media,1
+P010,A Cyber-Physical Fusion System for Stress Detection Using Multimodal and Social Media Data,P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,1
+P045,Trade-offs between machine learning and deep learning for mental illness detection on social media,P051,Deep Learning for Detecting Mental Disorder from User Content on Social Media,1
+P045,Trade-offs between machine learning and deep learning for mental illness detection on social media,P054,Lightweight advanced deep-learning models for stress detection on social media,1
+P051,Deep Learning for Detecting Mental Disorder from User Content on Social Media,P054,Lightweight advanced deep-learning models for stress detection on social media,1
+P005,Stress Detection from Social Media Articles: New Dataset Benchmark and Analytical Study,P013,Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing,1
+P005,Stress Detection from Social Media Articles: New Dataset Benchmark and Analytical Study,P008,Stress detection system for social media users,1
+P008,Stress detection system for social media users,P041,Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities,1
+P019,Calibration of Transformer-Based Models for Identifying Stress and Depression in Social Media,P054,Lightweight advanced deep-learning models for stress detection on social media,1

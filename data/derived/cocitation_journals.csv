@@ -1,0 +1,956 @@
+journal,cocitation_weight,journal_pairs,unique_cited_works,within_journal_weight,top_partner,top_partner_weight
+arXiv,4511,615,83,140,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),107
+IEEE Access,3313,633,70,99,Scientific Reports,102
+Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),1867,503,13,17,arXiv,107
+Scientific Reports,1845,447,33,67,IEEE Access,102
+Lecture notes in computer science,1742,462,39,22,arXiv,100
+npj Digital Medicine,1561,339,16,20,arXiv,56
+Journal of Medical Internet Research,1471,355,22,24,IEEE Access,67
+Conference on Empirical Methods in Natural Language Processing (EMNLP),1443,416,21,13,arXiv,99
+Proceedings of the conference - Association for Computational Linguistics. Meeting,1390,429,25,10,arXiv,83
+neural information processing systems,1370,279,21,23,arXiv,106
+Information Processing & Management,1243,429,15,7,arXiv,60
+Workshop on Computational Linguistics and Clinical Psychology (CLPsych),1153,300,12,26,arXiv,59
+IEEE Transactions on Computational Social Systems,1045,315,15,12,IEEE Access,41
+Expert Systems with Applications,1034,280,19,16,IEEE Access,73
+Proceedings of the International AAAI Conference on Web and Social Media,978,284,16,15,arXiv,67
+Unknown / other,896,407,22,3,arXiv,37
+PLoS ONE,887,382,18,5,IEEE Access,27
+International Conference on Machine Learning,865,271,13,7,arXiv,58
+International Workshop on Health Text Mining and Information Analysis (LOUHI),830,317,3,5,arXiv,46
+Frontiers in Psychiatry,800,283,11,6,Journal of Medical Internet Research,25
+Proceedings of the AAAI Conference on Artificial Intelligence,777,244,14,5,arXiv,60
+Language Resources and Evaluation Conference (LREC),751,302,12,2,arXiv,44
+Procedia Computer Science,734,301,14,10,IEEE Access,42
+CHI Conference on Human Factors in Computing Systems,646,300,8,4,arXiv,40
+Journal of Machine Learning Research,644,253,9,2,arXiv,34
+International Journal of Environmental Research and Public Health,619,244,10,4,IEEE Access,22
+IEEE Journal of Biomedical and Health Informatics,618,207,9,5,arXiv,29
+IEEE Transactions on Affective Computing,617,305,8,1,arXiv,22
+Multimedia Tools and Applications,610,292,13,1,IEEE Access,28
+Journal Of Big Data,597,309,6,2,IEEE Access,32
+IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,564,122,12,22,arXiv,46
+IEEE Transactions on Knowledge and Data Engineering,509,225,5,1,arXiv,24
+Machine Learning,454,225,8,4,arXiv,24
+International Conference on Learning Representations,448,211,5,3,arXiv,33
+International World Wide Web Conference (WWW),442,233,9,1,arXiv,21
+Social Network Analysis and Mining,436,226,10,1,IEEE Access,32
+Psychiatry Research,432,267,6,0,Lecture notes in computer science,14
+Journal of the American Medical Informatics Association,432,185,6,3,arXiv,23
+Neural Computing and Applications,419,192,8,1,IEEE Access,25
+Future Generation Computer Systems,406,231,4,0,IEEE Access,16
+Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP),398,126,9,5,arXiv,33
+Frontiers in Digital Health,389,122,4,3,Journal of Medical Internet Research,15
+ACM International Conference on Multimedia (ACM MM),375,206,3,1,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,14
+Current Opinion in Behavioral Sciences,370,225,3,0,arXiv,17
+ACM Transactions on Asian and Low-Resource Language Information Processing,362,135,9,7,Scientific Reports,35
+Information Fusion,361,228,5,0,arXiv,12
+Applied Sciences,360,190,6,1,IEEE Access,13
+Cognitive Computation,349,204,5,0,IEEE Access,18
+Springer eBooks,348,216,8,0,arXiv,21
+ACM Computing Surveys,346,211,5,0,Scientific Reports,12
+PeerJ Computer Science,342,177,6,3,IEEE Access,16
+International Conference on Computational Linguistics,341,184,8,0,arXiv,20
+ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD),336,201,4,0,arXiv,19
+International Joint Conference on Neural Networks (IJCNN),326,133,7,3,arXiv,18
+Translational Psychiatry,323,214,3,0,npj Digital Medicine,13
+Applied Soft Computing,323,158,6,1,Lecture notes in computer science,15
+Neurocomputing,322,136,8,3,arXiv,16
+Computational Intelligence and Neuroscience,321,173,9,3,IEEE Access,18
+JMIR Public Health and Surveillance,318,150,3,1,Journal of Medical Internet Research,14
+International Joint Conference on Artificial Intelligence,314,160,3,0,arXiv,18
+Findings of the Association for Computational Linguistics: ACL (Findings of ACL),308,162,5,0,arXiv,27
+Transactions of the Association for Computational Linguistics,307,206,6,0,arXiv,12
+Computational Intelligence,306,166,1,0,arXiv,20
+Cyberpsychology Behavior and Social Networking,304,212,5,0,IEEE Access,12
+Human-Centric Intelligent Systems,297,187,1,0,arXiv,12
+Information,296,215,7,0,IEEE Access,14
+Institutional Repositories DataBase (IRDB),295,156,2,0,arXiv,13
+"Workshop on Language Technology for Equality, Diversity, Inclusion (LT-EDI)",293,94,8,8,arXiv,23
+Internet Interventions,292,190,2,0,IEEE Access,13
+JMIR Medical Informatics,291,191,5,0,IEEE Access,11
+PubMed Central,291,163,6,2,IEEE Access,12
+Frontiers in Psychology,289,193,5,0,IEEE Access,9
+Journal of Affective Disorders,285,197,5,0,npj Digital Medicine,9
+Health Information Science and Systems,282,144,4,1,arXiv,14
+Journal of Biomedical Informatics,279,207,7,0,npj Digital Medicine,10
+JMIR Mental Health,278,168,11,1,Scientific Reports,15
+Natural Language Engineering,277,161,2,0,arXiv,20
+Lecture notes in networks and systems,273,166,7,1,IEEE Access,19
+Computers in Human Behavior,271,152,4,0,Lecture notes in computer science,11
+Computers in Biology and Medicine,271,93,5,3,IEEE Access,29
+Applied Intelligence,268,112,4,1,arXiv,15
+Electronics,268,171,9,0,IEEE Access,21
+Artificial Intelligence in Medicine,266,151,4,0,arXiv,15
+Workshop on Noisy User-generated Text (W-NUT),265,170,1,0,arXiv,11
+The Lancet,264,100,7,5,Scientific Reports,17
+Journal of Intelligent Information Systems,261,137,4,0,IEEE Access,13
+CEUR Workshop Proceedings,260,172,6,1,arXiv,11
+Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP),258,149,2,0,arXiv,17
+Artificial Intelligence Review,257,138,6,3,arXiv,14
+Proceedings of the ACM on Human-Computer Interaction,253,124,4,1,arXiv,21
+Archives of Computational Methods in Engineering,253,135,3,1,Scientific Reports,15
+Mathematics,249,190,5,0,IEEE Access,8
+Engineering Applications of Artificial Intelligence,244,147,4,0,IEEE Access,15
+Neural Computation,238,148,1,0,arXiv,17
+Neural Networks,235,150,5,0,IEEE Access,14
+Knowledge-Based Systems,229,71,5,3,arXiv,14
+Behavior Research Methods,228,91,4,3,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),14
+ACM Web Science Conference (WebSci),225,140,2,0,arXiv,16
+Psychological Bulletin,224,85,4,3,arXiv,23
+IEEE International Conference on Acoustics Speech and Signal Processing,218,132,3,0,arXiv,14
+JMIR Formative Research,218,168,5,0,arXiv,8
+SSRN Electronic Journal,216,141,5,0,IEEE Access,16
+IEEE International Conference on Big Data (BigData),212,128,6,1,arXiv,16
+Journal of the American Statistical Association,210,121,3,0,arXiv,13
+SN Computer Science,209,164,3,0,IEEE Access,7
+International Journal of Advanced Computer Science and Applications,207,155,10,0,IEEE Access,11
+Frontiers in Public Health,206,161,4,0,Lecture notes in computer science,6
+Information Sciences,205,105,4,0,arXiv,10
+International Conference on Artificial Intelligence and Statistics,203,148,3,0,arXiv,9
+International Workshop on Semantic Evaluation (SemEval),203,96,3,1,IEEE Access,20
+Journal of King Saud University - Computer and Information Sciences,202,119,3,0,Scientific Reports,11
+Psychological Medicine,202,162,2,0,IEEE Access,8
+Wiley eBooks,201,135,3,0,arXiv,12
+Sensors,196,115,11,6,IEEE Access,12
+Social Media Mining for Health Research and Applications Workshop and Shared Tasks (SMM4H),193,121,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),7
+Interspeech (USB),191,118,5,0,arXiv,16
+Current Psychiatry Reports,190,119,4,0,arXiv,10
+Lecture notes on data engineering and communications technologies,190,137,4,0,arXiv,9
+Journal of Personalized Medicine,190,143,3,0,npj Digital Medicine,9
+Arabian Journal for Science and Engineering,185,80,4,1,arXiv,14
+Network Modeling Analysis in Health Informatics and Bioinformatics,183,140,1,0,arXiv,7
+Lecture notes in electrical engineering,180,139,5,0,arXiv,10
+IEEE International Conference on Bioinformatics and Biomedicine (BIBM),179,111,4,0,Lecture notes in computer science,9
+Conference of the European Chapter of the Association for Computational Linguistics,177,113,3,0,arXiv,14
+ACM Transactions on Computing for Healthcare,176,127,2,0,arXiv,11
+Complexity,173,101,2,0,IEEE Access,13
+Pattern Recognition Letters,171,118,2,0,arXiv,8
+International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR),171,100,3,0,arXiv,10
+Communications in computer and information science,170,121,5,0,arXiv,11
+Clinical Natural Language Processing Workshop (ClinicalNLP),170,68,3,1,arXiv,16
+Online Social Networks and Media,168,102,3,0,IEEE Access,10
+BMJ Open,167,133,2,0,npj Digital Medicine,6
+Journal of Research in Personality,164,111,3,0,arXiv,8
+Addictive Behaviors,162,123,2,0,Lecture notes in computer science,6
+Proceedings - International Conference on Pattern Recognition/Proceedings/International Conference on Pattern Recognition,157,103,1,0,arXiv,14
+JMIR mhealth and uhealth,157,116,2,0,Scientific Reports,9
+ACM Conference on Computer Supported Cooperative Work (CSCW),156,134,2,0,Journal of Medical Internet Research,5
+Depression and Anxiety,156,134,2,0,Journal of Medical Internet Research,5
+Advances in intelligent systems and computing,156,103,5,1,Lecture notes in computer science,6
+Computers,156,129,2,0,Journal of Medical Internet Research,5
+Apress eBooks,152,118,3,1,Oxford University Press eBooks,6
+International Journal of Human-Computer Interaction,152,124,2,0,Journal of Medical Internet Research,5
+The Journal of Supercomputing,151,104,3,0,IEEE Access,15
+CHI Conference Extended Abstracts on Human Factors in Computing Systems (CHI EA),150,95,1,0,arXiv,12
+Journal of Medical Systems,148,125,2,0,Frontiers in Psychiatry,5
+Perspectives on Psychological Science,148,125,2,0,Frontiers in Psychiatry,5
+International Conference on Electronics and Sustainable Communication Systems (ICESC),146,109,4,0,IEEE Access,15
+International Conference on Inventive Research in Computing Applications (ICIRCA),144,111,1,0,Procedia Computer Science,5
+Journal of Behavioral Medicine,144,98,2,0,arXiv,9
+UvA-DARE (University of Amsterdam),144,89,2,0,arXiv,12
+Ghent University Academic Bibliography (Ghent University),142,91,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),13
+PsycTESTS Dataset,142,98,2,0,arXiv,10
+BMJ Quality & Safety,142,86,2,0,arXiv,11
+Frontiers in Genetics,139,119,2,0,Journal of Medical Internet Research,5
+JAMA,136,102,3,0,arXiv,8
+IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining (ASONAM),134,96,4,0,arXiv,9
+Scientific Data,134,48,2,1,neural information processing systems,12
+Healthcare,133,88,4,1,IEEE Access,6
+Decision Analytics Journal,133,108,1,0,Journal of Medical Internet Research,6
+Future Internet,132,76,3,1,IEEE Access,20
+JMIR Research Protocols,131,110,2,0,Journal of Medical Internet Research,5
+Archives of Pediatrics and Adolescent Medicine,130,109,2,0,Journal of Medical Internet Research,5
+Cognition & Emotion,130,83,1,0,arXiv,9
+NPARC,130,98,1,0,arXiv,5
+Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC),127,58,3,1,IEEE Access,8
+IOP Conference Series Materials Science and Engineering,124,98,3,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+Personnel Psychology,122,104,1,0,Journal of Medical Internet Research,5
+Health Care For Women International,122,104,1,0,Journal of Medical Internet Research,5
+International Journal for Equity in Health,122,104,1,0,Journal of Medical Internet Research,5
+Suicide and Life-Threatening Behavior,122,104,1,0,Journal of Medical Internet Research,5
+Standards in Genomic Sciences,122,104,1,0,Journal of Medical Internet Research,5
+University of North Texas Digital Library (University of North Texas),122,104,1,0,Journal of Medical Internet Research,5
+Translational Journal of the American College of Sports Medicine,122,104,1,0,Journal of Medical Internet Research,5
+Healthcare Management Forum,122,104,1,0,Journal of Medical Internet Research,5
+International Journal of Information Technology and Computer Science,122,104,1,0,Journal of Medical Internet Research,5
+IFIP advances in information and communication technology,122,104,1,0,Journal of Medical Internet Research,5
+Ethnicity & Disease,122,104,1,0,Journal of Medical Internet Research,5
+Computer Speech & Language,122,104,1,0,Journal of Medical Internet Research,5
+IEEE/ACM International Conference on Automated Software Engineering (ASE),122,104,1,0,Journal of Medical Internet Research,5
+Environmental Modelling & Software,122,104,1,0,Journal of Medical Internet Research,5
+Biological Conservation,122,104,1,0,Journal of Medical Internet Research,5
+Family Medicine and Community Health,122,104,1,0,Journal of Medical Internet Research,5
+Citizen Science Theory and Practice,122,104,1,0,Journal of Medical Internet Research,5
+Journal of Open Innovation Technology Market and Complexity,122,104,1,0,Journal of Medical Internet Research,5
+Health & Social Care in the Community,122,104,1,0,Journal of Medical Internet Research,5
+Autism Research,122,104,1,0,Journal of Medical Internet Research,5
+Canada Communicable Disease Report,122,104,1,0,Journal of Medical Internet Research,5
+JMIR Pediatrics and Parenting,122,104,1,0,Journal of Medical Internet Research,5
+ACM Transactions on Interactive Intelligent Systems,122,104,1,0,Journal of Medical Internet Research,5
+AIMS Public Health,122,104,1,0,Journal of Medical Internet Research,5
+Molecules,122,104,1,0,Journal of Medical Internet Research,5
+Language and Linguistics Compass,122,104,1,0,Journal of Medical Internet Research,5
+Current research in psychiatry,122,104,1,0,Journal of Medical Internet Research,5
+Water Research,122,104,1,0,Journal of Medical Internet Research,5
+Studies in big data,122,104,1,0,Journal of Medical Internet Research,5
+NAM Perspectives,122,104,1,0,Journal of Medical Internet Research,5
+JAMA Psychiatry,122,104,1,0,Journal of Medical Internet Research,5
+BMC Public Health,122,104,1,0,Journal of Medical Internet Research,5
+Technological Forecasting and Social Change,122,104,1,0,Journal of Medical Internet Research,5
+PeerJ,122,104,1,0,Journal of Medical Internet Research,5
+Design Studies,122,104,1,0,Journal of Medical Internet Research,5
+Pakistan Journal of Medical Sciences,122,104,1,0,Journal of Medical Internet Research,5
+International Journal for Population Data Science,122,104,1,0,Journal of Medical Internet Research,5
+EClinicalMedicine,122,104,1,0,Journal of Medical Internet Research,5
+Pattern Analysis and Applications,122,104,1,0,Journal of Medical Internet Research,5
+The Lancet Planetary Health,122,104,1,0,Journal of Medical Internet Research,5
+International Conference on Advance Computing and Innovative Technologies in Engineering (ICACITE),122,104,1,0,Journal of Medical Internet Research,5
+medRxiv,122,104,1,0,Journal of Medical Internet Research,5
+PLOS Digital Health,122,104,1,0,Journal of Medical Internet Research,5
+Symmetry,122,104,1,0,Journal of Medical Internet Research,5
+Adolescent Research Review,122,104,1,0,Journal of Medical Internet Research,5
+Cell Reports Medicine,122,104,1,0,Journal of Medical Internet Research,5
+Journal of Medicine Surgery and Public Health,122,104,1,0,Journal of Medical Internet Research,5
+The MIT Press eBooks,120,79,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),8
+Social Science Information,120,79,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),8
+Annual Meeting of the Association for Computational Linguistics: System Demonstrations (ACL Demo),120,79,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),8
+Journal of Psychosomatic Research,119,74,2,0,arXiv,10
+International Conference on System Modeling & Advancement in Research Trends (SMART),117,89,3,0,IEEE Access,12
+CIN Computers Informatics Nursing,116,92,1,0,arXiv,7
+Health An Interdisciplinary Journal for the Social Study of Health Illness and Medicine,115,75,2,0,arXiv,12
+International Journal of Machine Learning and Cybernetics,114,88,3,0,arXiv,9
+International Conference on Computing Communication Control and automation,114,82,1,0,Procedia Computer Science,7
+American Journal of Public Health,112,84,2,0,arXiv,8
+Routledge eBooks,112,84,2,0,arXiv,8
+Psychosomatic Medicine,109,81,2,0,Lecture notes in computer science,5
+World Wide Web,109,69,1,0,arXiv,6
+Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies,109,71,1,0,arXiv,9
+International Conference on Artificial Intelligence and Smart Energy (ICAIS),109,83,1,0,IEEE Access,9
+Studies in computational intelligence,109,73,4,0,arXiv,9
+Journal of Intelligent & Fuzzy Systems,108,90,3,0,arXiv,5
+Journal of Computers,107,71,1,0,Lecture notes in computer science,5
+Journal of Chemometrics,107,71,1,0,Lecture notes in computer science,5
+International Conference on Intelligent Systems and Control,107,71,1,0,Lecture notes in computer science,5
+Journal of Technology in Behavioral Science,105,20,3,3,Scientific Reports,27
+IEEE Internet of Things Journal,103,79,2,0,IEEE Access,5
+International Journal of Intelligent Systems and Applications in Engineering,103,80,2,0,arXiv,6
+IEEE International Conference on Multimedia and Expo (ICME),101,68,1,0,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,7
+http://aotp.fabad-ihe.ac.ir/article_133972_e76e2b3325f15997830e07bee5314cb5.pdf,100,74,1,0,Procedia Computer Science,4
+Journal of Artificial Intelligence Research,99,62,2,0,arXiv,9
+Annual Meeting of the Association for Computational Linguistics: Student Research Workshop (ACL SRW),98,69,3,0,arXiv,7
+IEEE ... International Conference on Data Mining workshops,98,70,3,0,arXiv,10
+Science,97,79,3,0,arXiv,7
+Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the International Joint Conference on Natural Language Processing (AACL-IJCNLP),97,74,2,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),6
+Information Systems Frontiers,96,71,2,0,IEEE Access,11
+Journal of Language and Social Psychology,95,74,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),6
+World Psychiatry,95,74,2,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),6
+Elsevier eBooks,95,71,3,0,IEEE Access,6
+International Journal of Information Management,95,72,2,0,IEEE Access,8
+"International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)",94,50,4,3,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),3
+Natural Language Processing Journal,94,71,3,0,IEEE Access,10
+PubMed,93,71,3,0,Proceedings of the International AAAI Conference on Web and Social Media,4
+Research portal (Tilburg University),93,63,1,0,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,7
+BJPsych Open,92,84,3,0,arXiv,5
+Computational Linguistics,92,60,2,0,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,7
+https://doi.org/10.18653/v1/2022.nlppower-1.3,92,62,1,0,arXiv,9
+Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery,92,74,4,0,IEEE Access,6
+"Computers, materials & continua/Computers, materials & continua (Print)",92,59,3,0,Scientific Reports,11
+International Conference on Intelligent Computing and Control Systems (ICICCS),91,70,3,0,arXiv,7
+Biometrics,91,62,1,0,Scientific Reports,10
+Social Media + Society,90,79,3,0,Lecture notes in computer science,4
+ACM International Conference on Web Search and Data Mining (WSDM),90,77,3,0,Lecture notes in computer science,4
+International Journal of Information Management Data Insights,90,70,3,0,IEEE Access,8
+Algorithms,90,67,2,0,Sensors,5
+"ACM Conference on Fairness, Accountability, and Transparency (FAccT)",89,72,1,0,Proceedings of the International AAAI Conference on Web and Social Media,4
+"International Conference on Cloud Computing, Data Science & Engineering (Confluence)",88,76,2,0,arXiv,3
+IEEE Computational Intelligence Magazine,88,65,2,0,IEEE Access,10
+LGBT Health,88,33,2,1,arXiv,12
+Bulletin of Electrical Engineering and Informatics,88,36,4,3,International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering,9
+Healthcare Analytics,85,54,1,0,Scientific Reports,12
+International Conference on Electronic Communication and Artificial Intelligence (ICECAI),84,39,2,1,arXiv,6
+Journal of Clinical Epidemiology,83,59,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),4
+IEEE International Conference on Healthcare Informatics (ICHI),83,60,2,0,arXiv,6
+Journal of Physics Conference Series,83,58,5,1,IEEE Access,8
+ACM Transactions on Intelligent Systems and Technology,83,68,3,0,arXiv,5
+American Psychiatric Association Publishing eBooks,83,61,1,0,Scientific Reports,8
+IEEE Intelligent Systems,82,66,3,0,arXiv,3
+Biomedical Engineering Communications,82,30,2,1,Scientific Reports,14
+Biomedical Signal Processing and Control,81,73,3,0,Machine Learning,3
+Qualitative Health Research,81,45,1,0,arXiv,10
+IEEE Transactions on Signal Processing,81,45,1,0,arXiv,10
+Journal of Latinx Psychology,81,45,1,0,arXiv,10
+Psychology of Sexual Orientation and Gender Diversity,81,45,2,0,arXiv,10
+International Conference on Information and Communications Technology (ICOIACT),81,45,1,0,arXiv,10
+Journal of Family Theory & Review,81,45,1,0,arXiv,10
+Biomedical Informatics Insights,81,64,1,0,arXiv,6
+"Workshop on Computational Approaches to Subjectivity, Sentiment and Social Media Analysis (WASSA)",80,67,2,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),4
+International Conference on Communication and Electronics Systems (ICCES),79,69,2,0,Journal Of Big Data,3
+Journal of Adolescent Health,79,56,2,0,arXiv,8
+Proceedings of the National Academy of Sciences,77,56,2,0,IEEE Access,5
+Nature,76,66,3,0,arXiv,7
+Journal of Applied Science and Technology Trends,76,38,2,1,Lecture notes in computer science,4
+Journal of Clinical Psychology,75,61,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+Journal of Personality,75,61,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+IEEE Transactions on Neural Networks,75,61,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+Journal of Mental Health and Human Behaviour,75,61,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.306.3881,75,61,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+Psychoneuroendocrinology,75,61,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+Bipolar Disorders,75,61,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+World Journal of Psychiatry,75,61,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+Nature Machine Intelligence,75,61,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+Psychiatria Danubina,75,61,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+Briefings in Bioinformatics,75,61,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+Workshop on Trustworthy Natural Language Processing (TrustNLP),75,61,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+IEEE Reviews in Biomedical Engineering,75,61,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+Heliyon,75,58,2,0,IEEE Access,4
+The Annals of Statistics,75,50,1,0,Machine Learning,5
+The Annals of the American Academy of Political and Social Science,75,50,1,0,Machine Learning,5
+Journal of Documentation,75,50,1,0,Machine Learning,5
+WORD,75,50,1,0,Machine Learning,5
+International Journal of Data Science and Analytics,75,50,1,0,Machine Learning,5
+Journal of Behavioral Data Science,75,50,1,0,Machine Learning,5
+Journal of applied meteorology,74,51,1,0,International Conference on Machine Learning,4
+Journal of the Royal Statistical Society Series B (Statistical Methodology),74,51,1,0,International Conference on Machine Learning,4
+Statistical Methods in Medical Research,74,51,1,0,International Conference on Machine Learning,4
+https://doi.org/10.18653/v1/n16-2007,74,51,1,0,International Conference on Machine Learning,4
+Research Portal (King's College London),74,51,1,0,International Conference on Machine Learning,4
+IEEE Transactions on Neural Systems and Rehabilitation Engineering,74,51,1,0,International Conference on Machine Learning,4
+Gender and Language,74,32,2,1,arXiv,8
+Tsinghua Science & Technology,74,57,1,0,IEEE Access,8
+Telematics and Informatics,74,57,1,0,IEEE Access,8
+Infection Genetics and Evolution,74,57,1,0,IEEE Access,8
+Journal of Information and Telecommunication,74,57,1,0,IEEE Access,8
+IEEE Engineering Management Review,74,57,1,0,IEEE Access,8
+IEEE Open Journal of the Computer Society,74,57,1,0,IEEE Access,8
+IEEE Symposium on Computers and Communications (ISCC),74,57,1,0,IEEE Access,8
+Infectious Disease Reports,74,57,1,0,IEEE Access,8
+International Conference on Information and Education Technology (ICIET),74,57,1,0,IEEE Access,8
+International Conference on Information & Communication Technology and System (ICTS),74,57,1,0,IEEE Access,8
+Applied Acoustics,74,57,1,0,IEEE Access,8
+Remote Sensing,73,66,2,0,IEEE Access,3
+Proceedings of the IEEE,71,50,2,0,Lecture notes in computer science,4
+IEEE Transactions on Neural Networks and Learning Systems,70,55,2,0,Proceedings of the International AAAI Conference on Web and Social Media,3
+Computer Methods and Programs in Biomedicine,70,57,2,0,arXiv,6
+International Conference on Advanced Computer Science and Information Systems,69,50,1,0,Lecture notes in computer science,3
+Energy and Buildings,69,50,1,0,Lecture notes in computer science,3
+International Multi-Conference on Organization of Knowledge and Advanced Technologies (OCTA),69,50,1,0,Lecture notes in computer science,3
+International Journal of Computers Communications & Control,69,55,1,0,IEEE Access,4
+https://doi.org/10.1109/aitb48515.2019.8947435,68,58,1,0,IEEE Access,4
+Cognitive Systems Research,68,57,1,0,Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP),3
+European Journal of Psychotraumatology,67,59,2,0,arXiv,4
+BMC Medical Informatics and Decision Making,67,48,2,0,Procedia Computer Science,4
+Cambridge University Engineering Department Publications Database,67,46,1,0,neural information processing systems,6
+Structural Safety,67,46,1,0,neural information processing systems,6
+IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW),67,46,1,0,neural information processing systems,6
+International journal of open information technologies,67,46,1,0,neural information processing systems,6
+Journal of Multidisciplinary Healthcare,67,46,1,0,neural information processing systems,6
+Scandinavian Journal of Trauma Resuscitation and Emergency Medicine,67,46,1,0,neural information processing systems,6
+Journal of Allergy and Clinical Immunology,67,46,1,0,neural information processing systems,6
+"ACM Conference on Health, Inference, and Learning (CHIL)",67,46,1,0,neural information processing systems,6
+https://doi.org/10.18653/v1/2021.acl-long.84,67,46,1,0,neural information processing systems,6
+Moscow University Psychology Bulletin,67,46,1,0,neural information processing systems,6
+International Conference on Pattern Recognition Applications and Methods,67,46,1,0,neural information processing systems,6
+Journal of Internal Medicine,67,46,1,0,neural information processing systems,6
+Journal of Automation and Control Engineering,67,46,1,0,neural information processing systems,6
+BMC Medical Research Methodology,67,46,1,0,neural information processing systems,6
+Artificial Intelligence,67,46,1,0,neural information processing systems,6
+Nature Medicine,67,46,1,0,neural information processing systems,6
+Oxford University Research Archive (ORA) (University of Oxford),67,46,1,0,neural information processing systems,6
+The Lancet Digital Health,66,58,1,0,Proceedings of the International AAAI Conference on Web and Social Media,3
+International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering,66,19,3,3,Bulletin of Electrical Engineering and Informatics,9
+Current Opinion in Psychology,65,53,2,0,arXiv,3
+National Conference on Artificial Intelligence,64,51,2,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),3
+BMC Psychology,64,49,3,0,arXiv,5
+Nature Reviews Disease Primers,63,41,3,1,The Lancet,7
+Journal of Information System Research (JOSH),63,55,2,0,arXiv,5
+Journal of Healthcare Engineering,62,54,3,0,Proceedings of the International AAAI Conference on Web and Social Media,3
+International Conference on Intelligent Communication Technologies and Virtual Mobile Networks (ICICV),62,50,2,0,IEEE Access,6
+International Journal of Innovative Technology and Exploring Engineering,62,55,1,0,arXiv,4
+Asian Nursing Research,62,50,1,0,IEEE Access,4
+ACM International Conference on Intelligent User Interfaces (IUI),61,49,1,0,Procedia Computer Science,4
+https://doi.org/10.1145/3326459.3329165,61,39,1,0,arXiv,4
+Workshop on Biomedical Language Processing (BioNLP),61,39,1,0,arXiv,4
+Scientific Programming,61,39,1,0,arXiv,4
+Wireless Personal Communications,61,39,1,0,arXiv,4
+Annual Meeting of the Special Interest Group on Discourse and Dialogue,61,39,1,0,arXiv,4
+Pattern Recognition,61,39,1,0,arXiv,4
+Annals of Internal Medicine,61,36,3,1,Journal of Medical Internet Research,8
+Nature Communications,60,47,2,0,IEEE Access,5
+BMJ,60,16,3,3,Journal of Medical Internet Research,12
+Applied Fruit Science,60,28,2,1,Language Resources and Evaluation Conference (LREC),4
+IEEE International Conference on Advances in Computing Research on Science Engineering and Technology (ACROSET),60,28,2,1,Language Resources and Evaluation Conference (LREC),4
+https://www.aclweb.org/anthology/W18-4102,58,48,1,0,Lecture notes in computer science,4
+IEEE Annual International Computer Software and Applications Conference (COMPSAC),58,38,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),7
+https://doi.org/10.18653/v1/2020.lifelongnlp-1.3,57,40,1,0,arXiv,6
+Quaid-e-Awam University Research Journal of Engineering Science & Technology,57,54,1,0,International Journal of Advanced Computer Science and Applications,2
+Computer Methods and Programs in Biomedicine Update,57,35,1,0,IEEE Access,9
+The British Journal of Psychiatry,56,44,2,0,Lecture notes in computer science,3
+Asian Journal of Psychiatry,55,43,1,0,IEEE Access,4
+Stress and Health,55,43,1,0,IEEE Access,4
+International Symposium on Chinese Spoken Language Processing (ISCSLP),55,43,1,0,IEEE Access,4
+International Journal of Engineering and Technology,55,43,1,0,IEEE Access,4
+"International Conference on Innovations in Information, Embedded and Communication Systems",55,43,1,0,IEEE Access,4
+Motivation and Emotion,55,43,1,0,IEEE Access,4
+Children and Youth Services Review,55,43,1,0,IEEE Access,4
+Nurse Education Today,55,43,1,0,IEEE Access,4
+"International Conference on System, Computation, Automation and Networking (ICSCAN)",55,43,1,0,IEEE Access,4
+Theseus (Ammattikorkeakoulujen),55,43,1,0,IEEE Access,4
+"IEEE Annual Information Technology, Electronics and Mobile Communication Conference (IEMCON)",55,43,1,0,IEEE Access,4
+"International Conference on Information Technology, Information Systems and Electrical Engineering (ICITISEE)",55,43,1,0,IEEE Access,4
+International Conference for Innovation in Technology (INOCON),55,43,1,0,IEEE Access,4
+The Lancet Public Health,55,43,1,0,IEEE Access,4
+"Behavior Research Methods, Instruments, & Computers",52,37,1,0,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,7
+Journal of Health and Social Behavior,52,37,1,0,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,7
+American Sociological Review,52,37,1,0,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,7
+Annual Review of Psychology,52,37,1,0,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,7
+Journal of the American Society for Information Science,52,37,1,0,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,7
+https://doi.org/10.3115/v1/p15-1130,52,37,1,0,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,7
+IEEE Winter Conference on Applications of Computer Vision,52,37,1,0,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,7
+https://doi.org/10.18653/v1/2021.acl-long.260,52,37,1,0,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,7
+https://doi.org/10.18653/v1/2021.acl-long.393,52,37,1,0,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,7
+https://doi.org/10.18653/v1/2021.acl-long.181,52,37,1,0,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,7
+Indonesian Journal of Electrical Engineering and Computer Science,52,43,2,0,IEEE Access,3
+Circulation,51,37,2,0,arXiv,4
+IEEE International Conference on Cognitive Informatics & Cognitive Computing (ICCI*CC),51,44,1,0,Lecture notes in computer science,3
+Nature Biotechnology,51,44,1,0,Lecture notes in computer science,3
+ACM Transactions on Information Systems,51,44,1,0,Lecture notes in computer science,3
+ORBi (University of Liège),51,44,1,0,Lecture notes in computer science,3
+IEEE Transactions on Circuits and Systems for Video Technology,51,44,1,0,Lecture notes in computer science,3
+Contemporary Sociology A Journal of Reviews,51,44,1,0,Lecture notes in computer science,3
+IEEE Transactions on Computational Biology and Bioinformatics,51,44,1,0,Lecture notes in computer science,3
+Computación y Sistemas,51,44,1,0,Lecture notes in computer science,3
+Neural Processing Letters,51,44,1,0,Lecture notes in computer science,3
+Synthesis lectures on human language technologies,51,44,1,0,Lecture notes in computer science,3
+Findings of the Association for Computational Linguistics: NAACL,51,43,2,0,Journal of Machine Learning Research,2
+Mathematical and Computational Applications,51,38,2,0,IEEE Access,9
+Diagnostics,50,46,2,0,Machine Learning,3
+IEEE Region 10 Symposium (TENSYMP),50,44,1,0,IEEE Access,3
+Diabetes & Metabolic Syndrome Clinical Research & Reviews,49,47,1,0,Lecture notes in computer science,2
+International journal of intelligent engineering and systems,49,40,2,0,IEEE Access,5
+Preprints.org,48,43,2,0,arXiv,3
+"FTRA International Conference on Mobile, Ubiquitous, and Intelligent Computing (MUSIC)",48,41,1,0,Lecture notes in computer science,4
+IEEE Communications Magazine,48,41,1,0,Lecture notes in computer science,4
+Wuhan University Journal of Natural Sciences,48,41,1,0,Lecture notes in computer science,4
+Chinese Journal of School Health,48,41,1,0,Lecture notes in computer science,4
+International Journal of Neural Systems,48,41,1,0,Lecture notes in computer science,4
+Research Policy,48,41,1,0,Lecture notes in computer science,4
+Psychology Research and Behavior Management,48,41,1,0,Lecture notes in computer science,4
+Globalization and Health,48,41,1,0,Lecture notes in computer science,4
+https://search.bvsalud.org/global-literature-on-novel-coronavirus-2019-ncov/resource/en/covidwho-1061631,48,41,1,0,Lecture notes in computer science,4
+Occupational and Environmental Medicine,48,41,1,0,Lecture notes in computer science,4
+International Conference on Intelligent Computing and Information Systems (ICICIS),48,41,1,0,Lecture notes in computer science,4
+Journal of Economic Literature,48,41,1,0,Lecture notes in computer science,4
+Behaviour Research and Therapy,48,41,1,0,Lecture notes in computer science,4
+The Computer Journal,48,41,1,0,Lecture notes in computer science,4
+Nature Reviews Endocrinology,48,46,1,0,International Conference on Learning Representations,2
+Neurobiology of Stress,48,46,1,0,International Conference on Learning Representations,2
+Behaviour and Information Technology,48,46,1,0,International Conference on Learning Representations,2
+Advances in experimental medicine and biology,48,46,1,0,International Conference on Learning Representations,2
+International review of neurobiology,48,46,1,0,International Conference on Learning Representations,2
+Science China Information Sciences,48,46,1,0,International Conference on Learning Representations,2
+Journal of Loss and Trauma,48,46,1,0,International Conference on Learning Representations,2
+Health Communication,48,46,1,0,International Conference on Learning Representations,2
+AI & Society,48,46,1,0,International Conference on Learning Representations,2
+Journal of Intelligent Systems,48,46,1,0,International Conference on Learning Representations,2
+European Neuropsychopharmacology,48,46,1,0,International Conference on Learning Representations,2
+The Journal of Physiology,48,46,1,0,International Conference on Learning Representations,2
+The Egyptian Journal of Neurology Psychiatry and Neurosurgery,48,46,1,0,International Conference on Learning Representations,2
+Social Sciences,48,46,1,0,International Conference on Learning Representations,2
+Data in Brief,47,41,2,0,arXiv,4
+"IEEE International Conference on Signal Processing, Information, Communication and Systems (SPICSCON)",47,39,1,0,IEEE Access,3
+https://www.aclweb.org/anthology/W11-0705.pdf,46,34,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),3
+"IEEE International Conference on Power, Control, Signals and Instrumentation Engineering (ICPCSI)",46,34,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),3
+"IEEE Intl Conf on Dependable, Autonomic and Secure Computing, Intl Conf on Pervasive Intelligence and Computing, Intl Conf on Cloud and Big Data Computing, Intl Conf on Cyber Science and Technology Congress (DASC/PiCom/CBDCom/CyberSciTech)",46,34,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),3
+International Conference on Knowledge and Systems Engineering/Proceedings,46,34,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),3
+IEEE International Symposium on Product Compliance Engineering - Asia (ISPCE-ASIA),46,34,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),3
+"International Conference on Networks, Multimedia and Information Technology (NMITCON)",46,39,2,0,"International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)",3
+International Conference on Data Intelligence and Cognitive Informatics (ICDICI),46,39,1,0,"International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)",3
+Stirling Online Research Repository (University of Stirling),45,35,1,0,arXiv,3
+Journal of Abnormal Psychology,45,35,1,0,arXiv,3
+Journal of Emergency Medicine,45,35,1,0,arXiv,3
+Child and Adolescent Psychiatry and Mental Health,45,35,1,0,arXiv,3
+Quarterly Journal of Experimental Psychology,45,35,1,0,arXiv,3
+International Conference on Information and Communication Systems (ICICS),45,35,1,0,arXiv,3
+Proceedings,45,35,1,0,arXiv,3
+Psychopharmacology Bulletin,45,35,1,0,arXiv,3
+Oxford University Press eBooks,45,14,3,3,Apress eBooks,6
+Language Resources and Evaluation,45,41,1,0,IEEE Access,3
+EPJ Data Science,44,43,2,0,arXiv,2
+International Conference on Inventive Computation Technologies (ICICT),44,36,2,0,arXiv,3
+Professional Psychology Research and Practice,44,31,1,0,arXiv,6
+ACM Transactions on Computer-Human Interaction,44,31,1,0,arXiv,6
+Molecular Psychiatry,44,31,1,0,arXiv,6
+IEEE Transactions on Pattern Analysis and Machine Intelligence,44,31,1,0,arXiv,6
+Psychological Trauma Theory Research Practice and Policy,44,31,1,0,arXiv,6
+International Conference on Advanced Science and Engineering (ICOASE),44,31,1,0,arXiv,6
+International conference Recent advances in natural language processing,44,31,1,0,arXiv,6
+IEEE International Conference on Data Science and Advanced Analytics (DSAA),44,31,1,0,arXiv,6
+International Conference on Contemporary Computing and Informatics (IC3I),43,36,1,0,IEEE Access,5
+International Conference on Fuzzy Systems and Knowledge Discovery (FSKD),42,37,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),3
+Speech Communication,42,37,1,0,arXiv,3
+Journal of Neural Engineering,42,37,1,0,arXiv,3
+"IEEE International Conference on Sensors, Electronics and Computer Engineering (ICSECE)",42,37,1,0,arXiv,3
+IEEE Transactions on Information Theory,42,37,1,0,arXiv,3
+IEEE International Conference on Frontiers Technology of Information and Computer (ICFTIC),42,37,1,0,arXiv,3
+Computational Statistics & Data Analysis,42,37,1,0,arXiv,3
+International Conference on Advanced Algorithms and Neural Networks (AANN),42,37,1,0,arXiv,3
+Assessment,42,36,1,0,Procedia Computer Science,3
+Kinetik Game Technology Information System Computer Network Computing Electronics and Control,42,37,2,0,Procedia Computer Science,6
+IEEE Sensors Journal,42,40,2,0,IEEE Transactions on Affective Computing,2
+Asian Conference on Innovation in Technology (ASIANCON),41,38,1,0,Conference on Empirical Methods in Natural Language Processing (EMNLP),2
+International Conference on Smart Systems and Inventive Technology (ICSSIT),41,27,1,0,arXiv,6
+PsycEXTRA Dataset,41,27,1,0,arXiv,6
+Current Opinion in Psychiatry,41,28,1,0,Scientific Reports,7
+Gothic.net,41,28,1,0,Scientific Reports,7
+Helda - University of Helsinki Institutional Repository,41,28,1,0,Scientific Reports,7
+Medical Data Mining,41,28,1,0,Scientific Reports,7
+Iran Journal of Computer Science,41,28,1,0,Scientific Reports,7
+Applied AI Letters,41,28,1,0,Scientific Reports,7
+Signal Image and Video Processing,41,28,1,0,Scientific Reports,7
+IEEE Transactions on Cognitive and Developmental Systems,41,28,1,0,Scientific Reports,7
+Journal of Ubiquitous Computing and Communication Technologies,41,37,1,0,IEEE Access,3
+Conference proceedings,40,36,1,0,arXiv,2
+Anxiety Stress & Coping,40,36,1,0,arXiv,2
+Journal of Information Science Theory and Practice,40,36,1,0,arXiv,2
+Journal of Applied Biomedicine,40,36,1,0,arXiv,2
+Asian Journal of Computer Science and Technology,40,36,1,0,arXiv,2
+Archives of Psychiatric Nursing,40,36,1,0,arXiv,2
+INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION,40,21,2,1,CRC Press eBooks,2
+Journal of Intelligent Systems and Internet of Things,38,36,2,0,Computational Intelligence and Neuroscience,2
+AIS Electronic Library (AISeL),38,35,1,0,arXiv,2
+Workshop on Insights from Negative Results in NLP (Insights),38,35,1,0,arXiv,2
+International Journal of Intelligent Networks,38,35,1,0,arXiv,2
+Journal of Affective Disorders Reports,38,35,1,0,arXiv,2
+European Journal of Technology,38,35,1,0,arXiv,2
+Imaging informatics for healthcare professionals,38,35,1,0,arXiv,2
+Mayo Clinic Proceedings Digital Health,38,35,1,0,arXiv,2
+International Conference on Electrical Engineering and Information Communication Technology,38,35,1,0,arXiv,2
+IBM Journal of Research and Development,38,36,1,0,Lecture notes in computer science,2
+International Journal of Engineering Research and,38,36,1,0,Lecture notes in computer science,2
+Digital Signal Processing,38,36,1,0,Lecture notes in computer science,2
+Communications of the ACM,38,36,1,0,Lecture notes in computer science,2
+Signal Processing and Communications Applications Conference (SIU),38,36,1,0,Lecture notes in computer science,2
+International Journal of Engineering & Technology,38,36,1,0,Lecture notes in computer science,2
+"International Conference on Machine Learning, Big Data and Business Intelligence (MLBDBI)",38,36,1,0,Lecture notes in computer science,2
+International Journal of Advanced Trends in Computer Science and Engineering,38,36,1,0,Lecture notes in computer science,2
+DiVA (Blekinge Institute of Technology),38,36,1,0,Lecture notes in computer science,2
+Drug Discovery Today,38,36,1,0,Lecture notes in computer science,2
+Alexandria Engineering Journal,38,36,1,0,Lecture notes in computer science,2
+Qubahan Academic Journal,38,36,1,0,Lecture notes in computer science,2
+Ad Hoc Networks,38,36,1,0,Lecture notes in computer science,2
+Frontiers in Pharmacology,38,36,1,0,Lecture notes in computer science,2
+Infectious Diseases and Therapy,38,36,1,0,Lecture notes in computer science,2
+Counselling Psychology Quarterly,37,30,1,0,arXiv,4
+Prevention Science,37,30,1,0,arXiv,4
+Journal of LGBTQ Issues in Counseling,37,30,1,0,arXiv,4
+Quality & Quantity,37,30,1,0,arXiv,4
+National Academies Press eBooks,37,30,1,0,arXiv,4
+Neophilologus,36,29,1,0,Scientific Reports,3
+Applied Psychology Health and Well-Being,36,29,1,0,Scientific Reports,3
+Cognitive Computation and Systems,36,29,1,0,Scientific Reports,3
+Array,36,29,1,0,Scientific Reports,3
+Cognitive Therapy and Research,36,29,1,0,Scientific Reports,3
+International Journal of Computational Intelligence Systems,36,29,1,0,Scientific Reports,3
+IEEE International Conference on Interdisciplinary Approaches in Technology and Management for Social Innovation (IATMSI),36,29,1,0,Scientific Reports,3
+International Conference on Natural Language Processing for Digital Humanities (NLP4DH),36,29,1,0,Scientific Reports,3
+International Conference on Intelligent Transportation and Smart Cities (ICITSC),36,29,1,0,Scientific Reports,3
+Multimedia Systems,36,29,1,0,Scientific Reports,3
+Bioinformatics,36,27,1,0,arXiv,4
+Journal of Ambient Intelligence and Humanized Computing,36,27,1,0,arXiv,4
+Computer,36,16,2,1,Proceedings of the International AAAI Conference on Web and Social Media,6
+International Journal for Research in Applied Science and Engineering Technology,35,32,2,0,IEEE Access,2
+The Lancet Psychiatry,35,28,1,0,The Lancet,2
+International Journal of Epidemiology,35,28,1,0,The Lancet,2
+Expert Systems,35,28,1,0,The Lancet,2
+JOIV International Journal on Informatics Visualization,35,28,1,0,The Lancet,2
+Obesity,35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+Studies on Ethno-Medicine,35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+IEEE Industry Applications Magazine,35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+Progress in Neuro-Psychopharmacology and Biological Psychiatry,35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+IEEE/ACS International Conference on Computer Systems and Applications (AICCSA),35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+http://psycnet.apa.org/record/2007-00566-000,35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+Frontiers in Neuroscience,35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+https://doi.org/10.1145/3551876.3554807,35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+Ecological Informatics,35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+Communications Faculty of Sciences University of Ankara Series A2-A3 Physical Sciences and Engineering,35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+Technologies,35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+ComTech Computer Mathematics and Engineering Applications,35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+IEEE Symposium on Wireless Technology & Applications (ISWTA),35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+Discover Artificial Intelligence,35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+Plant Molecular Biology,35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+Agriculture,35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+IEEE International Conference on Emerging Technologies and Applications (MPSec ICETA),35,34,1,0,International Workshop on Health Text Mining and Information Analysis (LOUHI),2
+Journal of Scientometric Research,35,18,1,0,Scientific Reports,9
+Big Data and Computing Visions,35,18,1,0,Scientific Reports,9
+QUT ePrints (Queensland University of Technology),34,33,1,0,arXiv,2
+European Psychologist,34,33,1,0,arXiv,2
+The Journal of Nervous and Mental Disease,34,33,1,0,arXiv,2
+Development and Psychopathology,34,33,1,0,arXiv,2
+Comprehensive Psychiatry,34,33,1,0,arXiv,2
+Naše společnost,34,33,1,0,arXiv,2
+Information Communication & Society,34,33,1,0,arXiv,2
+Repositorio Institucional de la Universidad de Huelva (Universidad de Huelva),34,33,1,0,arXiv,2
+Discourse & Communication,34,33,1,0,arXiv,2
+Maastricht Journal of European and Comparative Law,34,33,1,0,arXiv,2
+BDJ,34,33,1,0,arXiv,2
+Epidemiology and Psychiatric Sciences,34,33,1,0,arXiv,2
+IEEE International Conference on Enabling Technologies: Infrastructure for Collaborative Enterprises (WETICE),34,33,1,0,arXiv,2
+Journal of Refugee Studies,34,33,1,0,arXiv,2
+International University Symposium on Humanities and Arts (INUSHARTS),34,33,1,0,arXiv,2
+Economic Policy,34,33,1,0,arXiv,2
+International Conference on Advanced Computing and Communication Systems (ICACCS),34,32,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),2
+Information Retrieval,34,32,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),2
+International Symposium on Autonomous Decentralized Systems,34,32,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),2
+International Conference on Intelligent Sustainable Systems (ICISS),34,32,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),2
+https://dl.acm.org/action/showBook?doi=10.5555%2F2021109,34,32,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),2
+Psychiatry Investigation,34,32,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),2
+E3S Web of Conferences,34,17,2,1,Computational Intelligence and Neuroscience,4
+Frontiers in Artificial Intelligence,34,24,2,0,Sensors,4
+Gifted Child Quarterly,34,29,1,0,Proceedings of the International AAAI Conference on Web and Social Media,3
+IEEE International Multitopic Conference (INMIC),34,29,1,0,Proceedings of the International AAAI Conference on Web and Social Media,3
+Frontiers in Neuroendocrinology,34,29,1,0,Proceedings of the International AAAI Conference on Web and Social Media,3
+Dialogues in Clinical Neuroscience,34,29,1,0,Proceedings of the International AAAI Conference on Web and Social Media,3
+Waste Management & Research The Journal for a Sustainable Circular Economy,34,29,1,0,Proceedings of the International AAAI Conference on Web and Social Media,3
+ISME Communications,34,29,1,0,Proceedings of the International AAAI Conference on Web and Social Media,3
+BioMed Research International,34,29,1,0,Proceedings of the International AAAI Conference on Web and Social Media,3
+International Conference on Artificial Intelligence and Machine Learning (CAIML),34,29,1,0,Proceedings of the International AAAI Conference on Web and Social Media,3
+"Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics",34,29,1,0,Proceedings of the International AAAI Conference on Web and Social Media,3
+Neuroscience & Biobehavioral Reviews,34,28,2,0,The Lancet,3
+IEEE Transactions on Intelligent Transportation Systems,34,30,1,0,IEEE Access,3
+電腦學刊,34,30,1,0,IEEE Access,3
+Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi),34,30,1,0,IEEE Access,3
+JMIR AI,34,30,1,0,IEEE Access,3
+Computers & Electrical Engineering,34,30,1,0,IEEE Access,3
+Aslib Journal of Information Management,34,30,1,0,IEEE Access,3
+International Conference on Cyber and IT Service Management (CITSM),34,30,1,0,IEEE Access,3
+CERN Document Server (European Organization for Nuclear Research),33,30,1,0,Machine Learning,3
+Biomimetics,33,30,1,0,Machine Learning,3
+Potato Research,33,30,1,0,Machine Learning,3
+RePEc: Research Papers in Economics,33,30,1,0,Machine Learning,3
+IEEE Transactions on Very Large Scale Integration (VLSI) Systems,32,26,1,0,IEEE Access,4
+IEEE Transactions on Circuits & Systems II Express Briefs,32,26,1,0,IEEE Access,4
+Software Practice and Experience,32,26,1,0,IEEE Access,4
+Modern Physics Letters A,32,26,1,0,IEEE Access,4
+Quantum Information Processing,32,26,1,0,IEEE Access,4
+Journal of Health Psychology,32,26,1,0,IEEE Access,4
+International Conference on Data Science and Its Applications (ICoDSA),32,26,1,0,IEEE Access,4
+International Journal of ADVANCED AND APPLIED SCIENCES,32,26,1,0,IEEE Access,4
+Journal of Computer Signal and System Research,32,26,1,0,IEEE Access,4
+Mathematical Modelling and Engineering Problems,32,26,1,0,IEEE Access,4
+Quantum Science and Technology,32,26,1,0,IEEE Access,4
+https://doi.org/10.18653/v1/w17-1612,31,25,1,0,IEEE Access,3
+International Journal of Engineering and Advanced Technology,31,25,1,0,arXiv,3
+Advances in parallel computing,31,29,2,0,arXiv,3
+International Journal of Computer Applications,31,25,1,0,PLoS ONE,3
+British Journal of General Practice,30,27,1,0,Proceedings of the International AAAI Conference on Web and Social Media,2
+BMC Family Practice,30,27,1,0,Proceedings of the International AAAI Conference on Web and Social Media,2
+BMC Genomics,30,27,1,0,Proceedings of the International AAAI Conference on Web and Social Media,2
+Psychological Reports,30,27,1,0,Proceedings of the International AAAI Conference on Web and Social Media,2
+Education and Information Technologies,30,27,1,0,Proceedings of the International AAAI Conference on Web and Social Media,2
+International Journal of Information and Communication Technology,30,27,1,0,Proceedings of the International AAAI Conference on Web and Social Media,2
+ACM Conference on Hypertext and Social Media (HT),30,16,2,1,Findings of the Association for Computational Linguistics: ACL (Findings of ACL),2
+Journal of Applied Fluid Mechanics,30,26,1,0,Language Resources and Evaluation Conference (LREC),2
+Soft Computing,30,26,1,0,Language Resources and Evaluation Conference (LREC),2
+International Conference on Smart Electronics and Communication (ICOSEC),30,26,1,0,Language Resources and Evaluation Conference (LREC),2
+Information Systems Research,30,26,1,0,Language Resources and Evaluation Conference (LREC),2
+International Conference on Decision Aid Sciences and Applications (DASA),30,26,1,0,Language Resources and Evaluation Conference (LREC),2
+Current Medical Imaging Formerly Current Medical Imaging Reviews,30,26,1,0,Language Resources and Evaluation Conference (LREC),2
+Results in Engineering,30,26,1,0,Language Resources and Evaluation Conference (LREC),2
+"International Conference on Advances in Computing, Communication and Materials (ICACCM)",30,26,1,0,Language Resources and Evaluation Conference (LREC),2
+IEEE International Conference on ICT in Business Industry & Government (ICTBIG),30,26,1,0,Language Resources and Evaluation Conference (LREC),2
+The Knee,30,26,1,0,Language Resources and Evaluation Conference (LREC),2
+Personality and Individual Differences,29,21,1,0,arXiv,5
+IEEE Asia-Pacific Conference on Computer Science and Data Engineering (CSDE),29,23,1,0,IEEE Access,6
+International Conference on Information and Communication Technology for Development for Africa (ICT4DA),29,23,1,0,IEEE Access,6
+International Conference on Frontiers of Information Technology (FIT),29,23,1,0,IEEE Access,6
+IEEE International Women in Engineering (WIE) Conference on Electrical and Computer Engineering (WIECON-ECE),29,23,1,0,IEEE Access,6
+"IEEE Uttar Pradesh Section International Conference on Electrical, Electronics and Computer Engineering (UPCON)",29,23,1,0,IEEE Access,6
+IEEE Transactions on Information Forensics and Security,29,23,1,0,IEEE Access,6
+Systems,29,23,1,0,IEEE Access,6
+"International Conference on IoT, Data Science and Advanced Computing (IDSAC)",29,23,1,0,IEEE Access,6
+ACM Symposium on Document Engineering (DocEng),28,24,1,0,arXiv,3
+International Conference on Information Science and Systems (ICISS),28,24,1,0,arXiv,3
+RIVF International Conference on Computing and Communication Technologies (RIVF),28,24,1,0,arXiv,3
+Database,28,25,1,0,Scientific Reports,3
+The American Journal of Human Genetics,28,25,1,0,Scientific Reports,3
+Nucleic Acids Research,28,25,1,0,Scientific Reports,3
+Acta Psychiatrica Scandinavica,28,25,1,0,Scientific Reports,3
+IEEE International Conference on Data Engineering Workshops (ICDEW),28,25,1,0,Scientific Reports,3
+Proceedings of Machine Learning Research,28,25,1,0,Scientific Reports,3
+American Journal of Psychiatry,26,20,1,0,Conference on Empirical Methods in Natural Language Processing (EMNLP),3
+Atherosclerosis,26,20,1,0,Conference on Empirical Methods in Natural Language Processing (EMNLP),3
+Cancer Causes & Control,26,20,1,0,Conference on Empirical Methods in Natural Language Processing (EMNLP),3
+VTechWorks (Virginia Tech),26,20,1,0,Conference on Empirical Methods in Natural Language Processing (EMNLP),3
+International Joint Conference on Computer Science and Software Engineering,26,22,1,0,arXiv,3
+https://espace.library.uq.edu.au/view/UQ:177140,26,20,1,0,arXiv,4
+British Journal of Social and Clinical Psychology,26,20,1,0,arXiv,4
+Annals of Behavioral Medicine,26,20,1,0,arXiv,4
+IEEE/CVF International Conference on Computer Vision (ICCV),26,20,1,0,arXiv,4
+Journal of Computer and Communications,26,20,1,0,arXiv,4
+"http://www.ijeast.com/papers/32-34,Tesma102,IJEAST.pdf",26,24,1,0,Procedia Computer Science,3
+http://files.eric.ed.gov/fulltext/EJ1244645.pdf,26,24,1,0,Procedia Computer Science,3
+https://doi.org/10.1109/cds49703.2020.00091,26,24,1,0,Procedia Computer Science,3
+Turkish Journal of Computer and Mathematics Education (TURCOMAT),26,24,1,0,Procedia Computer Science,3
+"International Conference on Computer, Communication, Chemical, Materials and Electronic Engineering (IC4ME2)",25,18,1,0,arXiv,4
+IAES International Journal of Artificial Intelligence,25,18,1,0,arXiv,4
+Arabic Natural Language Processing Workshop (WANLP),25,22,1,0,arXiv,3
+International Journal of Software Science and Computational Intelligence,25,22,1,0,arXiv,3
+New Generation Computing,25,22,1,0,arXiv,3
+Journal of Heredity,25,22,1,0,IEEE Access,2
+Handbook of health economics,25,22,1,0,IEEE Access,2
+Addictive Behaviors Reports,25,22,1,0,IEEE Access,2
+Current Addiction Reports,25,22,1,0,IEEE Access,2
+"International Conference on Machine Learning, Big Data, Cloud and Parallel Computing (COM-IT-CON)",25,22,1,0,IEEE Access,2
+Journal of Eating Disorders,25,22,1,0,IEEE Access,2
+Computational Economics,25,22,1,0,IEEE Access,2
+Egyptian Informatics Journal,25,23,1,0,IEEE Access,3
+Journal of ICT Research and Applications,25,23,1,0,IEEE Access,3
+International Conference on Mobile Computing and Sustainable Informatics (ICMCSI),25,23,1,0,IEEE Access,3
+International Journal of Cognitive Computing in Engineering,25,23,1,0,IEEE Access,3
+Tehnički glasnik,25,23,1,0,IEEE Access,3
+Complex & Intelligent Systems,25,23,1,0,IEEE Access,3
+Electronic Commerce Research,25,23,1,0,IEEE Access,3
+IEEE Transactions on Emerging Topics in Computational Intelligence,25,23,1,0,IEEE Access,3
+Guangdong-Hong Kong-Macao Greater Bay Area International Conference on Digital Economy and Artificial Intelligence (DEAI),25,23,1,0,IEEE Access,3
+Biomedical and Therapeutics Letters,25,23,1,0,IEEE Access,3
+Machine Learning with Applications,25,23,1,0,IEEE Access,3
+Machine Learning and Knowledge Extraction,25,23,1,0,IEEE Access,3
+ACM Conference on Recommender Systems (RecSys),25,19,1,0,"Workshop on Language Technology for Equality, Diversity, Inclusion (LT-EDI)",4
+Annual Review of Linguistics,25,19,1,0,"Workshop on Language Technology for Equality, Diversity, Inclusion (LT-EDI)",4
+Scholarpedia,25,19,1,0,"Workshop on Language Technology for Equality, Diversity, Inclusion (LT-EDI)",4
+Frontiers in Neurorobotics,25,19,1,0,"Workshop on Language Technology for Equality, Diversity, Inclusion (LT-EDI)",4
+Integrated series on information systems/Integrated series in information systems,25,19,1,0,"Workshop on Language Technology for Equality, Diversity, Inclusion (LT-EDI)",4
+EXCLI journal,25,19,1,0,"Workshop on Language Technology for Equality, Diversity, Inclusion (LT-EDI)",4
+Advanced studies in theoretical and applied econometrics,25,19,1,0,"Workshop on Language Technology for Equality, Diversity, Inclusion (LT-EDI)",4
+"International Conference on Behavioral, Economic, and Socio-Cultural Computing",25,19,1,0,"Workshop on Language Technology for Equality, Diversity, Inclusion (LT-EDI)",4
+Algorithms for intelligent systems,25,19,1,0,"Workshop on Language Technology for Equality, Diversity, Inclusion (LT-EDI)",4
+Archives of Medical Science,24,21,1,0,IEEE Access,3
+Nursing Open,24,21,1,0,IEEE Access,3
+Neuroscience Research,24,21,1,0,IEEE Access,3
+Supportive Care in Cancer,24,21,1,0,IEEE Access,3
+Journal of Psychiatric Research,24,21,1,0,IEEE Access,3
+IEEE Transactions on Instrumentation and Measurement,24,21,1,0,IEEE Access,3
+Journal of Management Information Systems,24,21,1,0,IEEE Access,3
+International Journal of Indian Psychology,23,17,1,0,Journal Of Big Data,3
+http://www2.psy.unsw.edu.au/DASS/Malaysian/ramli_Bahasa_article.pdf,23,20,1,0,PLoS ONE,2
+JISA(Jurnal Informatika dan Sains),23,20,1,0,PLoS ONE,2
+Biochemia Medica,23,20,1,0,PLoS ONE,2
+"International Conference on Communications, Computing and Artificial Intelligence (CCCAI)",23,20,1,0,PLoS ONE,2
+International Conference on Artificial Intelligence and Data Sciences (AiDAS),23,20,1,0,PLoS ONE,2
+Journal of Information Science,22,20,1,0,IEEE International Conference on Big Data (BigData),2
+Educational and Psychological Measurement,22,16,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+Human Communication Research,22,16,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+Public Opinion Quarterly,22,16,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+Proceedings of the ... ACM-IEEE International Symposium on Empirical Software Engineering and Measurement/International Symposium on Empirical Software Engineering and Measurement,22,16,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+Journal of Computational Social Science,22,16,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),5
+Abstract and Applied Analysis,22,19,1,0,IEEE Access,3
+Societies,22,19,1,0,IEEE Access,3
+Big Data and Cognitive Computing,22,19,1,0,IEEE Access,3
+Journal of Computational Science,22,17,1,0,Bulletin of Electrical Engineering and Informatics,3
+HardwareX,22,17,1,0,Bulletin of Electrical Engineering and Informatics,3
+Applied Bionics and Biomechanics,22,17,1,0,Bulletin of Electrical Engineering and Informatics,3
+Jordanian International Biomedical Engineering Conference (JIBEC),22,17,1,0,Bulletin of Electrical Engineering and Informatics,3
+Engineering Technology & Applied Science Research,22,17,1,0,Bulletin of Electrical Engineering and Informatics,3
+International Journal of Biomedical Imaging,22,17,1,0,Bulletin of Electrical Engineering and Informatics,3
+Korean Journal of Anesthesiology,22,20,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),2
+https://www.thinkmind.org/download.php?articleid=data_analytics_2016_3_20_60032,22,20,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),2
+ILKOM Jurnal Ilmiah,22,20,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),2
+Jurnal Sains dan Informatika,22,20,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),2
+International Journal of Advanced Statistics and IT&C for Economics and Life Sciences,22,20,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),2
+J-SIGN (Journal of Informatics Information System and Artificial Intelligence),22,20,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),2
+The Critical Review of Social Sciences Studies,22,20,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),2
+International Journal of Sciences and Innovation Engineering,22,20,1,0,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),2
+IEEE International Conference on Semantic Computing (ICSC),21,20,2,0,IEEE International Conference on Big Data (BigData),2
+Accademia University Press eBooks,21,21,1,0,Lecture notes in computer science,1
+International Conference on Military Communications and Information Systems (ICMCIS),21,21,1,0,Lecture notes in computer science,1
+International Journal of Healthcare Management,21,21,1,0,Lecture notes in computer science,1
+Ingénierie des systèmes d information,21,21,1,0,Lecture notes in computer science,1
+Fusion Practice and Applications,21,21,1,0,Lecture notes in computer science,1
+"International Conference on Communication, Security and Artificial Intelligence (ICCSAI)",21,21,1,0,Lecture notes in computer science,1
+Psychological Methods,21,18,1,0,Proceedings of the conference - Association for Computational Linguistics. Meeting,2
+http://anthology.aclweb.org/W/W04/W04-1013.pdf,21,18,1,0,Proceedings of the conference - Association for Computational Linguistics. Meeting,2
+International Health,21,18,1,0,Proceedings of the conference - Association for Computational Linguistics. Meeting,2
+Journal of Engineering Advancements,21,18,1,0,Proceedings of the conference - Association for Computational Linguistics. Meeting,2
+International Conference on Computational Linguistics and Annual Meeting of the Association for Computational Linguistics (COLING/ACL),21,18,1,0,Proceedings of the conference - Association for Computational Linguistics. Meeting,2
+Workshop for NLP Open Source Software (NLP-OSS),21,18,1,0,Proceedings of the conference - Association for Computational Linguistics. Meeting,2
+CRC Press eBooks,20,19,1,0,INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION,2
+https://www.cc.gatech.edu/~isbell/reading/papers/Rish.pdf,20,19,1,0,INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION,2
+The Journal of Educational Research,20,19,1,0,INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION,2
+http://www.idosi.org/wasj/wasj5(5)/5.pdf,20,19,1,0,INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION,2
+Annual Review of Clinical Psychology,20,19,1,0,INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION,2
+http://www.jatit.org/volumes/research-papers/Vol12No1/1Vol12No1.pdf,20,19,1,0,INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION,2
+https://doi.org/10.13140/rg.2.1.4886.4809,20,19,1,0,INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION,2
+International Conference on Communications and Signal Processing (ICCSP),20,19,1,0,INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION,2
+MATEC Web of Conferences,20,19,1,0,INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION,2
+Medical & Biological Engineering & Computing,20,19,1,0,INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION,2
+"IEEE International Conference on Networking, Sensing and Control (ICNSC)",20,20,1,0,International Conference on Intelligent Agent & Multi-Agent Systems (IAMA),1
+International Conference on Intelligent Agent & Multi-Agent Systems (IAMA),20,20,1,0,"IEEE International Conference on Networking, Sensing and Control (ICNSC)",1
+International Symposium on Multidisciplinary Studies and Innovative Technologies (ISMSIT),20,20,1,0,"IEEE International Conference on Networking, Sensing and Control (ICNSC)",1
+"International Conference on Automation, Computational and Technology Management (ICACTM)",20,20,1,0,"IEEE International Conference on Networking, Sensing and Control (ICNSC)",1
+IEEE International Conference on Tools with Artificial Intelligence (ICTAI),20,20,1,0,"IEEE International Conference on Networking, Sensing and Control (ICNSC)",1
+"International Conference on Electronics, Communication and Aerospace Technology (ICECA)",20,20,1,0,"IEEE International Conference on Networking, Sensing and Control (ICNSC)",1
+"International Conference on Information, Intelligence, Systems & Applications (IISA)",20,20,1,0,"IEEE International Conference on Networking, Sensing and Control (ICNSC)",1
+Psychological Science,20,19,1,0,Healthcare,2
+American Journal of Pharmaceutical Education,20,19,1,0,Healthcare,2
+International Conference on Natural Language Processing and Information Retrieval (NLPIR),20,19,1,0,Healthcare,2
+Journal of Information and Data Management,20,19,1,0,Healthcare,2
+Technology and Society Perspectives (TACIT),20,19,1,0,Healthcare,2
+World Journal of Advanced Research and Reviews,20,19,1,0,Healthcare,2
+International Journal of Mental Health and Addiction,20,10,2,1,PLoS ONE,4
+British Journal of Management,20,14,1,0,Journal of Medical Internet Research,4
+Systematic Reviews,20,14,1,0,Journal of Medical Internet Research,4
+Digital Health,20,14,1,0,Journal of Medical Internet Research,4
+Sri Lanka Journal of Psychiatry,20,10,2,1,arXiv,4
+IEEE Transactions on Multimedia,19,19,1,0,IEEE Transactions on Computational Social Systems,1
+Frontiers in Physiology,18,18,1,0,National Conference on Artificial Intelligence,1
+CyberPsychology & Behavior,18,14,1,0,Proceedings of the International AAAI Conference on Web and Social Media,3
+Biological Psychiatry Cognitive Neuroscience and Neuroimaging,18,14,1,0,Proceedings of the International AAAI Conference on Web and Social Media,3
+Journal of Healthcare Informatics Research,18,14,1,0,Proceedings of the International AAAI Conference on Web and Social Media,3
+International Conference on Communication Systems and Network Technologies,17,15,1,0,Computational Intelligence and Neuroscience,2
+International Conference on Recent Trends in Information Technology,17,15,1,0,Computational Intelligence and Neuroscience,2
+IEEE Technological Innovations in ICT for Agriculture and Rural Development (TIAR),17,15,1,0,Computational Intelligence and Neuroscience,2
+IEEE Transactions on Industrial Informatics,17,15,1,0,Computational Intelligence and Neuroscience,2
+IEEE Transactions on Sustainable Energy,17,15,1,0,Computational Intelligence and Neuroscience,2
+IEEE Communications Surveys & Tutorials,17,15,1,0,Computational Intelligence and Neuroscience,2
+IEEE Transactions on Systems Man and Cybernetics Systems,17,15,1,0,Computational Intelligence and Neuroscience,2
+IEEE International Conference on Communication Systems and Network Technologies (CSNT),17,15,1,0,Computational Intelligence and Neuroscience,2
+International Journal of Emerging Technology and Advanced Engineering,17,15,1,0,Computational Intelligence and Neuroscience,2
+International Journal of Communication Systems,17,15,1,0,Computational Intelligence and Neuroscience,2
+Physical Communication,17,15,1,0,Computational Intelligence and Neuroscience,2
+Bursa Uludag University - AVESIS,17,17,1,0,Journal of Computational and Theoretical Nanoscience,1
+Journal of Computational and Theoretical Nanoscience,17,17,1,0,Bursa Uludag University - AVESIS,1
+International Conference on Computational Intelligence and Communication Networks (CICN),17,17,1,0,Journal of Computational and Theoretical Nanoscience,1
+ADCAIJ ADVANCES IN DISTRIBUTED COMPUTING AND ARTIFICIAL INTELLIGENCE JOURNAL,17,17,1,0,Journal of Computational and Theoretical Nanoscience,1
+International Journal of Engineering and Technology Innovation,17,17,1,0,Journal of Computational and Theoretical Nanoscience,1
+Advances in Technology Innovation,17,17,1,0,Journal of Computational and Theoretical Nanoscience,1
+Mathematical and Computer Modelling,17,17,1,0,Applied Intelligence,1
+INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT,17,17,1,0,Mathematical and Computer Modelling,1
+Journal of Advanced Research in Applied Sciences and Engineering Technology,17,17,1,0,Mathematical and Computer Modelling,1
+Jurnal Sisfokom (Sistem Informasi dan Komputer),17,17,1,0,Mathematical and Computer Modelling,1
+International Conference on Integration of Emerging Technologies for the Digital World (ICIETDW),17,17,1,0,Mathematical and Computer Modelling,1
+International Conference on Integrated Circuits and Communication Systems (ICICACS),17,17,1,0,Mathematical and Computer Modelling,1
+Distill,17,15,1,0,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,2
+Archives of Medicine and Health Sciences,16,13,1,0,IEEE Access,3
+International Journal of Mental Health Systems,16,13,1,0,IEEE Access,3
+International Conference in Software Engineering Research and Innovation (CONISOFT),16,13,1,0,IEEE Access,3
+AHFE international,16,13,1,0,IEEE Access,3
+Advances in transdisciplinary engineering,16,13,1,0,IEEE Access,3
+International Journal of Education and Management Engineering,16,13,1,0,IEEE Access,3
+Indian Journal of Psychiatric Social Work,16,13,1,0,IEEE Access,3
+Annual Conference of the Society of Instrument and Control Engineers of Japan (SICE),16,14,1,0,Procedia Computer Science,3
+Computer Science Review,16,14,1,0,Procedia Computer Science,3
+European Journal of Computer Science and Information Technology,16,14,1,0,Procedia Computer Science,3
+International Conference on Advances in Science and Technology (ICAST),16,14,1,0,"International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)",3
+International Conference on Advanced Computing & Communication Technologies (ICACCTech),16,14,1,0,"International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)",3
+"International Conference on Computing, Communication and Networking Technologies (ICCCNT)",16,14,1,0,"International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)",3
+International Conference on Vocational Education and Electrical Engineering (ICVEE),16,14,1,0,"International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)",3
+"International Conference on Automation, Computing and Renewable Systems (ICACRS)",16,14,1,0,"International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)",3
+International Conference on Multi-Agent Systems for Collaborative Intelligence (ICMSCI),16,14,1,0,"International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)",3
+"International Conference on Advances in Computer Science, Electrical, Electronics, and Communication Technologies (CE2CT)",16,14,1,0,"International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)",3
+International Conference on Inventive Computing and Informatics (ICICI),16,14,1,0,"International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)",3
+International Conference on Computing Technologies & Data Communication (ICCTDC),16,14,1,0,"International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)",3
+BMC Bioinformatics,16,16,1,0,Assessment,1
+Hellenic Conference on Artificial Intelligence,16,16,1,0,Assessment,1
+IEEE International Conference on Bioinformatics and Bioengineering (BIBE),16,16,1,0,Assessment,1
+Jurnal Informatika,16,16,1,0,Assessment,1
+IEEE Spoken Language Technology Workshop (SLT),16,16,1,0,Assessment,1
+"Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",16,16,1,0,Assessment,1
+Fronteiras Journal of Social Technological and Environmental Science,15,12,1,0,Oxford University Press eBooks,3
+Journal of Mental Health,15,12,1,0,Oxford University Press eBooks,3
+Health informatics,15,12,1,0,Oxford University Press eBooks,3
+"International Conference on Signal Processing, Computing and Control (ISPCC)",15,12,1,0,Oxford University Press eBooks,3
+IGI Global eBooks,15,12,1,0,Oxford University Press eBooks,3
+Journal of Education Humanities and Social Sciences,15,12,1,0,Oxford University Press eBooks,3
+Research Square,15,12,1,0,Oxford University Press eBooks,3
+REST Journal on Data Analytics and Artificial Intelligence,15,12,1,0,Oxford University Press eBooks,3
+International Journal of Computer Networks And Applications,15,12,1,0,Oxford University Press eBooks,3
+Journal of Mental Health Counseling,15,12,1,0,Oxford University Press eBooks,3
+Nature Biomedical Engineering,15,14,1,0,ACM Conference on Hypertext and Social Media (HT),2
+IEEE International Conference on Artificial Intelligence and Mechatronics Systems (AIMS),15,14,1,0,ACM Conference on Hypertext and Social Media (HT),2
+International Journal of Molecular Sciences,15,13,1,0,arXiv,2
+Cureus,15,13,1,0,arXiv,2
+Advances in human and social aspects of technology book series,15,13,1,0,arXiv,2
+"International Conference on Electrical, Computer and Communication Engineering",15,13,1,0,arXiv,2
+Neurobiology of Learning and Memory,14,11,1,0,arXiv,3
+Psicología Educativa,14,11,1,0,arXiv,3
+Brain Informatics,14,11,1,0,arXiv,3
+International Conference on Affective Computing and Intelligent Interaction and workshops,14,11,1,0,arXiv,3
+Frontiers in Oncology,14,11,1,0,arXiv,3
+IEEE International Symposium on Biomedical Imaging (ISBI),14,11,1,0,arXiv,3
+International Journal of Advances in Intelligent Informatics,14,14,1,0,JMIR Medical Informatics,1
+International Conference on Innovative Sustainable Computational Technologies (CISCT),14,14,1,0,JMIR Medical Informatics,1
+"Studies in systems, decision and control",14,14,1,0,JMIR Medical Informatics,1
+Environment and Social Psychology,14,14,1,0,JMIR Medical Informatics,1
+International Conference on Artificial Intelligence for Internet of Things (AIIoT),14,14,1,0,JMIR Medical Informatics,1
+International Conference for Emerging Technology (INCET),14,14,1,0,JMIR Medical Informatics,1
+International Conference on Sustainable Computing and Smart Systems (ICSCSS),14,14,1,0,JMIR Medical Informatics,1
+Winter Summit on Smart Computing and Networks (WiSSCoN),14,12,1,0,arXiv,3
+"International Conference on Innovative Computing, Intelligent Communication and Smart Electrical Systems (ICSES)",14,12,1,0,arXiv,3
+Asia-Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC),14,13,1,0,IEEE Access,2
+IEEE International Conference on Knowledge Engineering and Applications (ICKEA),14,13,1,0,IEEE Access,2
+International Journal of Synthetic Emotions,14,13,1,0,IEEE Access,2
+World Congress on Information and Communication Technologies,13,12,1,0,IEEE International Conference on Big Data (BigData),2
+Lecture notes in business information processing,12,11,1,0,IEEE Transactions on Computational Social Systems,2
+User Modeling and User-Adapted Interaction,12,11,1,0,IEEE Transactions on Computational Social Systems,2
+JURNAL EDUKASI Jurnal Bimbingan Konseling,12,11,1,0,IEEE Transactions on Computational Social Systems,2
+Computational and Mathematical Organization Theory,12,8,1,0,Language Resources and Evaluation Conference (LREC),2
+"IEEE International Conference on Distributed Computing, VLSI, Electrical Circuits and Robotics (DISCOVER)",12,12,1,0,https://www.aclweb.org/anthology/W11-0705.pdf,1
+EAI Endorsed Transactions on Pervasive Health and Technology,12,12,1,0,International Joint Conference on Computer Science and Software Engineering,1
+International Conference on Image Information Processing (ICIIP),12,12,1,0,International Joint Conference on Computer Science and Software Engineering,1
+International Journal of experimental research and review,12,12,1,0,International Joint Conference on Computer Science and Software Engineering,1
+International Conference on Artificial Intelligence for Innovations in Healthcare Industries (ICAIIHI),12,12,1,0,International Joint Conference on Computer Science and Software Engineering,1
+Journal of Emerging Technologies and Innovative Research,11,11,1,0,IEEE Transactions on Knowledge and Data Engineering,1
+https://doi.org/10.13140/rg.2.2.22413.26088,11,11,1,0,IEEE Transactions on Knowledge and Data Engineering,1
+Workshop on Data-Driven User Behavioral Modelling and Mining from Social Media (DUBMMSM),11,11,1,0,Multimedia Tools and Applications,1
+International Conference on Wireless and Telematics (ICWT),11,9,1,0,npj Digital Medicine,2
+Indonesian Journal of Electrical Engineering and Informatics (IJEEI),11,9,1,0,npj Digital Medicine,2
+International Conference on Optimization Techniques for Learning (ICOTL),10,9,1,0,"Workshop on Language Technology for Equality, Diversity, Inclusion (LT-EDI)",2
+Franklin Open,10,9,1,0,"Workshop on Language Technology for Equality, Diversity, Inclusion (LT-EDI)",2
+International Conference on Emerging Technologies in Engineering Applications (ICETEA),10,9,1,0,"Workshop on Language Technology for Equality, Diversity, Inclusion (LT-EDI)",2
+https://doi.org/10.1109/icsc45622.2019.8938353,10,10,1,0,EPJ Data Science,1
+https://www.ijert.org/research/survey-on-detecting-stress-based-on-social-interaction-in-social-networks-IJERTCONV9IS12040.pdf,10,10,1,0,EPJ Data Science,1
+International Journal of Recent Technology and Engineering (IJRTE),10,10,1,0,EPJ Data Science,1
+International Journal of Mental Health,10,8,1,0,International Journal of Mental Health and Addiction,2
+Social Psychiatry and Psychiatric Epidemiology,10,8,1,0,International Journal of Mental Health and Addiction,2
+Business & IT,10,8,1,0,International Journal of Mental Health and Addiction,2
+International Journal of Research in Business and Social Science (2147-4478),10,8,1,0,International Journal of Mental Health and Addiction,2
+Computers & Industrial Engineering,10,9,1,0,Journal of Physics Conference Series,2
+IEEE International Conference on Advances and Developments in Electrical and Electronics Engineering (ICADEE),10,9,1,0,Journal of Physics Conference Series,2
+"International Conference on Software, Systems and Information Technology (SSITCON)",10,9,1,0,Journal of Physics Conference Series,2
+International Conference on Information and Communication Technologies for Ageing Well and e-Health (ICT4AWE),10,10,1,0,IEEE Transactions on Computational Social Systems,1
+Global Conference in Emerging Technology (GINOTECH),10,10,1,0,IEEE Transactions on Computational Social Systems,1
+Computational and Mathematical Methods in Medicine,10,8,1,0,arXiv,2
+Stigma Research and Action,10,8,1,0,arXiv,2
+International Journal on Advances in ICT for Emerging Regions (ICTer),10,8,1,0,arXiv,2
+IEEE International Conference on Industrial and Information Systems (ICIIS),9,9,1,0,The Journal of Clinical Endocrinology & Metabolism,1
+The Journal of Clinical Endocrinology & Metabolism,9,9,1,0,IEEE International Conference on Industrial and Information Systems (ICIIS),1
+Frontiers in Robotics and AI,9,9,1,0,The Journal of Clinical Endocrinology & Metabolism,1
+The Canadian Journal of Psychiatry,9,9,1,0,The Journal of Clinical Endocrinology & Metabolism,1
+International Journal of Advanced Research in Science Communication and Technology,9,9,1,0,The Journal of Clinical Endocrinology & Metabolism,1
+Anales de Medicina Interna,9,9,1,0,Workshop on Computational Linguistics and Clinical Psychology (CLPsych),1
+Minimally Invasive Therapy & Allied Technologies,9,9,1,0,Anales de Medicina Interna,1
+"International Conference on Smart Technologies, Communication and Robotics (STCR)",9,8,1,0,IEEE Access,2
+SLEEP,9,9,1,0,Frontiers in Psychiatry,1
+International Journal of Research and Innovation in Applied Science,9,9,1,0,Frontiers in Psychiatry,1
+Hawaii International Conference on System Sciences (HICSS),9,9,1,0,Frontiers in Psychiatry,1
+Frontiers in Medicine,9,9,1,0,Frontiers in Psychiatry,1
+Frontiers in Medical Technology,9,9,1,0,Science,1
+ACM SIGMOD Record,9,9,1,0,Science,1
+International Conference on Mechatronics and Intelligent Robotics (ICMIR),9,9,1,0,Science,1
+Indian Journal of Science and Technology,9,9,1,0,Science,1
+International Conference on Computer Communication and Informatics (ICCCI),8,8,1,0,Archives of Pediatrics and Adolescent Medicine,1
+International Conference on Inventive Systems and Control (ICISC),8,7,1,0,PLoS ONE,2
+Business Horizons,8,8,1,0,JMIR Medical Informatics,1
+Discover Mental Health,8,8,1,0,JMIR Medical Informatics,1
+https://doi.org/10.37766/inplasy2024.10.0104,8,8,1,0,JMIR Medical Informatics,1
+Informatics,8,8,1,0,JMIR Medical Informatics,1
+International Journal of Recent Trends in Engineering and Research,7,7,1,0,IEEE International Conference on Acoustics Speech and Signal Processing,1
+Current Neuropharmacology,7,7,1,0,Asian Nursing Research,1
+IEEE Transactions on Device and Materials Reliability,7,7,1,0,Asian Nursing Research,1
+International Journal of Impotence Research,7,7,1,0,Asian Nursing Research,1
+ACS Applied Materials & Interfaces,7,7,1,0,Asian Nursing Research,1
+Journal of Occupational Health Psychology,6,6,1,0,New England Journal of Medicine,1
+New England Journal of Medicine,6,6,1,0,Journal of Occupational Health Psychology,1
+RADS Journal of Biological Research & Applied Sciences,6,6,1,0,New England Journal of Medicine,1
+American Psychologist,2,2,1,0,Journal of Machine Learning Research,1

@@ -1,0 +1,625 @@
+{
+  "generated_at_utc": "2026-12-08T10:28:59.697621+00:00",
+  "dataset": {
+    "title": "SLR: deteksi stres / kesehatan mental pada media sosial (2021-2026)",
+    "query": {
+      "tahun_mulai": 2021,
+      "tahun_akhir": 2026,
+      "scopus": "TITLE-ABS-KEY((\"stress detection\" OR \"stress level detection\" OR \"stress identification\" OR \"stress classification\" OR \"mental stress detection\" OR \"psychological stress\" OR \"mental health detection\") AND (\"social media\" OR Twitter OR \"X platform\" OR \"Twitter data\" OR \"social media text\" OR tweets OR microblogging) AND (\"IndoBERT\" OR \"Indonesian BERT\" OR BERT OR \"pre-trained language model\" OR transformer OR \"natural language processing\" OR NLP) AND (\"multi-label classification\" OR \"multilabel classification\" OR \"multi-class classification\" OR \"text classification\" OR \"deep learning\" OR \"machine learning\")) AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)",
+      "wos": "TS=(\"stress detection\" OR \"stress level detection\" OR \"stress identification\" OR \"stress classification\" OR \"mental stress detection\" OR \"psychological stress\") AND TS=(\"social media\" OR Twitter OR \"X platform\" OR \"Twitter data\" OR tweets OR microblogging) AND TS=(IndoBERT OR \"Indonesian BERT\" OR BERT OR \"pre-trained language model\" OR transformer OR \"natural language processing\" OR NLP) AND TS=(\"multi-label classification\" OR \"multilabel classification\" OR \"multi-class classification\" OR \"text classification\" OR \"deep learning\" OR \"machine learning\")",
+      "sciencedirect": [
+        {
+          "title": "\"stress detection\" OR \"stress classification\" OR \"mental stress detection\"",
+          "qs": "(\"social media\" OR Twitter OR tweets) AND (NLP OR BERT OR transformer OR \"text classification\")"
+        },
+        {
+          "title": "IndoBERT OR \"Indonesian BERT\" OR \"Indonesian language model\"",
+          "qs": "(Twitter OR tweets OR \"social media\") AND (classification OR \"mental health\" OR stress)"
+        },
+        {
+          "title": "\"multi-label classification\" OR \"multilabel classification\"",
+          "qs": "(\"social media\" OR Twitter OR tweets) AND (BERT OR transformer OR NLP OR \"deep learning\")"
+        },
+        {
+          "title": "\"mental health detection\" OR \"psychological stress\" OR \"mental health classification\"",
+          "qs": "(\"social media\" OR Twitter OR tweets) AND (NLP OR BERT OR \"machine learning\")"
+        },
+        {
+          "title": "Twitter OR \"social media\" OR tweets",
+          "qs": "(\"stress detection\" OR \"stress analysis\" OR \"stress classification\") AND (dataset OR \"text mining\" OR NLP)"
+        }
+      ]
+    },
+    "search_log": [
+      {
+        "database": "Scopus",
+        "tanggal": "2026-12-03",
+        "kueri": "TITLE-ABS-KEY((\"stress detection\" OR \"stress level detection\" OR \"stress identification\" OR \"stress classification\" OR \"mental stress detection\" OR \"psychological stress\" OR \"mental health detection\") AND (\"social media\" OR Twitter OR \"X platform\" OR \"Twitter data\" OR \"social media text\" OR tweets OR microblogging) AND (\"IndoBERT\" OR \"Indonesian BERT\" OR BERT OR \"pre-trained language model\" OR transformer OR \"natural language processing\" OR NLP) AND (\"multi-label classification\" OR \"multilabel classification\" OR \"multi-class classification\" OR \"text classification\" OR \"deep learning\" OR \"machine learning\")) AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)",
+        "tahun": "2021-2026",
+        "jumlah_hasil": 115,
+        "per_tahun": "{\"2021\": 1, \"2022\": 9, \"2023\": 7, \"2024\": 24, \"2025\": 34, \"2026\": 40}",
+        "catatan": ""
+      },
+      {
+        "database": "Web of Science Core Collection",
+        "tanggal": "2026-12-03",
+        "kueri": "TS=(\"stress detection\" OR \"stress level detection\" OR \"stress identification\" OR \"stress classification\" OR \"mental stress detection\" OR \"psychological stress\") AND TS=(\"social media\" OR Twitter OR \"X platform\" OR \"Twitter data\" OR tweets OR microblogging) AND TS=(IndoBERT OR \"Indonesian BERT\" OR BERT OR \"pre-trained language model\" OR transformer OR \"natural language processing\" OR NLP) AND TS=(\"multi-label classification\" OR \"multilabel classification\" OR \"multi-class classification\" OR \"text classification\" OR \"deep learning\" OR \"machine learning\")",
+        "tahun": "2021-2026",
+        "jumlah_hasil": 18,
+        "per_tahun": "{\"2021\": 1, \"2022\": 4, \"2023\": 3, \"2024\": 6, \"2025\": 3, \"2026\": 1}",
+        "catatan": "8 rekaman dibuang (bukan Article/Proceedings Paper)"
+      },
+      {
+        "database": "Gabungan",
+        "tanggal": "2026-12-03",
+        "kueri": "",
+        "tahun": "",
+        "jumlah_hasil": 116,
+        "per_tahun": "",
+        "catatan": "9 duplikat dihapus; 21 tanpa abstrak"
+      }
+    ]
+  },
+  "stats": {
+    "corpus_papers": 116,
+    "papers_with_doi": 112,
+    "papers_resolved": 112,
+    "references_extracted": 2786,
+    "unique_referenced_works": 2082,
+    "reference_metadata_resolved": 2761,
+    "errors": 0,
+    "references_rows": 2786,
+    "citation_edges": 69,
+    "cocitation_pairs": 2000,
+    "cocitation_journal_rows": 955,
+    "corpus_cocitation_pairs": 41
+  },
+  "graph_metrics": {
+    "nodes": 116,
+    "edges": 69,
+    "density": 0.005172,
+    "avg_degree": 1.1897,
+    "isolated_nodes": 70,
+    "reciprocity": 0.0,
+    "weak_components": 73,
+    "strong_components": 116,
+    "largest_weak_component": 42,
+    "largest_strong_component": 1,
+    "max_in_degree": 19,
+    "max_out_degree": 6
+  },
+  "top_journals_by_cocitation": [
+    {
+      "journal": "arXiv",
+      "cocitation_weight": 4511,
+      "journal_pairs": 615,
+      "unique_cited_works": 83,
+      "within_journal_weight": 140,
+      "top_partner": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "top_partner_weight": 107
+    },
+    {
+      "journal": "IEEE Access",
+      "cocitation_weight": 3313,
+      "journal_pairs": 633,
+      "unique_cited_works": 70,
+      "within_journal_weight": 99,
+      "top_partner": "Scientific Reports",
+      "top_partner_weight": 102
+    },
+    {
+      "journal": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "cocitation_weight": 1867,
+      "journal_pairs": 503,
+      "unique_cited_works": 13,
+      "within_journal_weight": 17,
+      "top_partner": "arXiv",
+      "top_partner_weight": 107
+    },
+    {
+      "journal": "Scientific Reports",
+      "cocitation_weight": 1845,
+      "journal_pairs": 447,
+      "unique_cited_works": 33,
+      "within_journal_weight": 67,
+      "top_partner": "IEEE Access",
+      "top_partner_weight": 102
+    },
+    {
+      "journal": "Lecture notes in computer science",
+      "cocitation_weight": 1742,
+      "journal_pairs": 462,
+      "unique_cited_works": 39,
+      "within_journal_weight": 22,
+      "top_partner": "arXiv",
+      "top_partner_weight": 100
+    },
+    {
+      "journal": "npj Digital Medicine",
+      "cocitation_weight": 1561,
+      "journal_pairs": 339,
+      "unique_cited_works": 16,
+      "within_journal_weight": 20,
+      "top_partner": "arXiv",
+      "top_partner_weight": 56
+    },
+    {
+      "journal": "Journal of Medical Internet Research",
+      "cocitation_weight": 1471,
+      "journal_pairs": 355,
+      "unique_cited_works": 22,
+      "within_journal_weight": 24,
+      "top_partner": "IEEE Access",
+      "top_partner_weight": 67
+    },
+    {
+      "journal": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "cocitation_weight": 1443,
+      "journal_pairs": 416,
+      "unique_cited_works": 21,
+      "within_journal_weight": 13,
+      "top_partner": "arXiv",
+      "top_partner_weight": 99
+    },
+    {
+      "journal": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "cocitation_weight": 1390,
+      "journal_pairs": 429,
+      "unique_cited_works": 25,
+      "within_journal_weight": 10,
+      "top_partner": "arXiv",
+      "top_partner_weight": 83
+    },
+    {
+      "journal": "neural information processing systems",
+      "cocitation_weight": 1370,
+      "journal_pairs": 279,
+      "unique_cited_works": 21,
+      "within_journal_weight": 23,
+      "top_partner": "arXiv",
+      "top_partner_weight": 106
+    },
+    {
+      "journal": "Information Processing & Management",
+      "cocitation_weight": 1243,
+      "journal_pairs": 429,
+      "unique_cited_works": 15,
+      "within_journal_weight": 7,
+      "top_partner": "arXiv",
+      "top_partner_weight": 60
+    },
+    {
+      "journal": "Workshop on Computational Linguistics and Clinical Psychology (CLPsych)",
+      "cocitation_weight": 1153,
+      "journal_pairs": 300,
+      "unique_cited_works": 12,
+      "within_journal_weight": 26,
+      "top_partner": "arXiv",
+      "top_partner_weight": 59
+    },
+    {
+      "journal": "IEEE Transactions on Computational Social Systems",
+      "cocitation_weight": 1045,
+      "journal_pairs": 315,
+      "unique_cited_works": 15,
+      "within_journal_weight": 12,
+      "top_partner": "IEEE Access",
+      "top_partner_weight": 41
+    },
+    {
+      "journal": "Expert Systems with Applications",
+      "cocitation_weight": 1034,
+      "journal_pairs": 280,
+      "unique_cited_works": 19,
+      "within_journal_weight": 16,
+      "top_partner": "IEEE Access",
+      "top_partner_weight": 73
+    },
+    {
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "cocitation_weight": 978,
+      "journal_pairs": 284,
+      "unique_cited_works": 16,
+      "within_journal_weight": 15,
+      "top_partner": "arXiv",
+      "top_partner_weight": 67
+    }
+  ],
+  "top_cocitation_pairs": [
+    {
+      "ref_a_id": "W2963341956",
+      "ref_a_title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "ref_a_journal": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "ref_b_id": "W2965373594",
+      "ref_b_title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+      "ref_b_journal": "arXiv",
+      "count": 7,
+      "citing_papers": 7
+    },
+    {
+      "ref_a_id": "W2963341956",
+      "ref_a_title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "ref_a_journal": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "ref_b_id": "W2987392802",
+      "ref_b_title": "Dreaddit: A Reddit Dataset for Stress Analysis in Social Media",
+      "ref_b_journal": "International Workshop on Health Text Mining and Information Analysis (LOUHI)",
+      "count": 7,
+      "citing_papers": 7
+    },
+    {
+      "ref_a_id": "W2963341956",
+      "ref_a_title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "ref_a_journal": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "ref_b_id": "W3209409148",
+      "ref_b_title": "MentalBERT: Publicly Available Pretrained Language Models for Mental Healthcare",
+      "ref_b_journal": "Language Resources and Evaluation Conference (LREC)",
+      "count": 6,
+      "citing_papers": 6
+    },
+    {
+      "ref_a_id": "W2927148761",
+      "ref_a_title": "Detection of Depression-Related Posts in Reddit Social Media Forum",
+      "ref_a_journal": "IEEE Access",
+      "ref_b_id": "W2963341956",
+      "ref_b_title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "ref_b_journal": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "count": 6,
+      "citing_papers": 6
+    },
+    {
+      "ref_a_id": "W2250553926",
+      "ref_a_title": "Quantifying Mental Health Signals in Twitter",
+      "ref_a_journal": "Workshop on Computational Linguistics and Clinical Psychology (CLPsych)",
+      "ref_b_id": "W2963341956",
+      "ref_b_title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "ref_b_journal": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "count": 5,
+      "citing_papers": 5
+    },
+    {
+      "ref_a_id": "W2965373594",
+      "ref_a_title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+      "ref_a_journal": "arXiv",
+      "ref_b_id": "W2987392802",
+      "ref_b_title": "Dreaddit: A Reddit Dataset for Stress Analysis in Social Media",
+      "ref_b_journal": "International Workshop on Health Text Mining and Information Analysis (LOUHI)",
+      "count": 5,
+      "citing_papers": 5
+    },
+    {
+      "ref_a_id": "W2600145262",
+      "ref_a_title": "Detecting Stress Based on Social Interactions in Social Networks",
+      "ref_a_journal": "IEEE Transactions on Knowledge and Data Engineering",
+      "ref_b_id": "W2987392802",
+      "ref_b_title": "Dreaddit: A Reddit Dataset for Stress Analysis in Social Media",
+      "ref_b_journal": "International Workshop on Health Text Mining and Information Analysis (LOUHI)",
+      "count": 5,
+      "citing_papers": 5
+    },
+    {
+      "ref_a_id": "W4220883868",
+      "ref_a_title": "Stress detection using natural language processing and machine learning over social interactions",
+      "ref_a_journal": "Journal Of Big Data",
+      "ref_b_id": "W4362554093",
+      "ref_b_title": "Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing",
+      "ref_b_journal": "Human-Centric Intelligent Systems",
+      "count": 5,
+      "citing_papers": 5
+    },
+    {
+      "ref_a_id": "W2896457183",
+      "ref_a_title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "ref_a_journal": "arXiv",
+      "ref_b_id": "W2965373594",
+      "ref_b_title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+      "ref_b_journal": "arXiv",
+      "count": 4,
+      "citing_papers": 4
+    },
+    {
+      "ref_a_id": "W2040467972",
+      "ref_a_title": "CROWDSOURCING A WORD–EMOTION ASSOCIATION LEXICON",
+      "ref_a_journal": "Computational Intelligence",
+      "ref_b_id": "W2582664174",
+      "ref_b_title": "Natural language processing in mental health applications using non-clinical texts",
+      "ref_b_journal": "Natural Language Engineering",
+      "count": 4,
+      "citing_papers": 4
+    },
+    {
+      "ref_a_id": "W2040467972",
+      "ref_a_title": "CROWDSOURCING A WORD–EMOTION ASSOCIATION LEXICON",
+      "ref_a_journal": "Computational Intelligence",
+      "ref_b_id": "W2963341956",
+      "ref_b_title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "ref_b_journal": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "count": 4,
+      "citing_papers": 4
+    },
+    {
+      "ref_a_id": "W2040467972",
+      "ref_a_title": "CROWDSOURCING A WORD–EMOTION ASSOCIATION LEXICON",
+      "ref_a_journal": "Computational Intelligence",
+      "ref_b_id": "W2987392802",
+      "ref_b_title": "Dreaddit: A Reddit Dataset for Stress Analysis in Social Media",
+      "ref_b_journal": "International Workshop on Health Text Mining and Information Analysis (LOUHI)",
+      "count": 4,
+      "citing_papers": 4
+    },
+    {
+      "ref_a_id": "W2250553926",
+      "ref_a_title": "Quantifying Mental Health Signals in Twitter",
+      "ref_a_journal": "Workshop on Computational Linguistics and Clinical Psychology (CLPsych)",
+      "ref_b_id": "W3013908145",
+      "ref_b_title": "Methods in predictive techniques for mental health status on social media: a critical review",
+      "ref_b_journal": "npj Digital Medicine",
+      "count": 4,
+      "citing_papers": 4
+    },
+    {
+      "ref_a_id": "W2250553926",
+      "ref_a_title": "Quantifying Mental Health Signals in Twitter",
+      "ref_a_journal": "Workshop on Computational Linguistics and Clinical Psychology (CLPsych)",
+      "ref_b_id": "W4223610593",
+      "ref_b_title": "Natural language processing applied to mental illness detection: a narrative review",
+      "ref_b_journal": "npj Digital Medicine",
+      "count": 4,
+      "citing_papers": 4
+    },
+    {
+      "ref_a_id": "W2582664174",
+      "ref_a_title": "Natural language processing in mental health applications using non-clinical texts",
+      "ref_a_journal": "Natural Language Engineering",
+      "ref_b_id": "W4223610593",
+      "ref_b_title": "Natural language processing applied to mental illness detection: a narrative review",
+      "ref_b_journal": "npj Digital Medicine",
+      "count": 4,
+      "citing_papers": 4
+    }
+  ],
+  "top_papers_by_pagerank": [
+    {
+      "pid": "P002",
+      "title": "Stress detection using natural language processing and machine learning over social interactions",
+      "year": "2022",
+      "journal": "Journal of Big Data",
+      "pagerank": 0.095209,
+      "in_degree": 19,
+      "out_degree": 0,
+      "ref_count": 35
+    },
+    {
+      "pid": "P013",
+      "title": "Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing",
+      "year": "2023",
+      "journal": "Human Centric Intelligent Systems",
+      "pagerank": 0.033676,
+      "in_degree": 10,
+      "out_degree": 0,
+      "ref_count": 52
+    },
+    {
+      "pid": "P019",
+      "title": "Calibration of Transformer-Based Models for Identifying Stress and Depression in Social Media",
+      "year": "2024",
+      "journal": "IEEE Transactions on Computational Social Systems",
+      "pagerank": 0.021547,
+      "in_degree": 5,
+      "out_degree": 0,
+      "ref_count": 75
+    },
+    {
+      "pid": "P041",
+      "title": "Detection and Analysis of Stress-Related Posts in Reddit's Acamedic Communities",
+      "year": "2024",
+      "journal": "IEEE Access",
+      "pagerank": 0.019609,
+      "in_degree": 6,
+      "out_degree": 3,
+      "ref_count": 56
+    },
+    {
+      "pid": "P008",
+      "title": "Stress detection system for social media users",
+      "year": "2022",
+      "journal": "Procedia Computer Science",
+      "pagerank": 0.019035,
+      "in_degree": 5,
+      "out_degree": 1,
+      "ref_count": 12
+    },
+    {
+      "pid": "P003",
+      "title": "Investigations in Psychological Stress Detection from Social Media Text using Deep Architectures",
+      "year": "2022",
+      "journal": "Proceedings International Conference on Pattern Recognition",
+      "pagerank": 0.01876,
+      "in_degree": 4,
+      "out_degree": 0,
+      "ref_count": 27
+    },
+    {
+      "pid": "P005",
+      "title": "Stress Detection from Social Media Articles: New Dataset Benchmark and Analytical Study",
+      "year": "2022",
+      "journal": "Proceedings of the International Joint Conference on Neural Networks",
+      "pagerank": 0.017248,
+      "in_degree": 4,
+      "out_degree": 0,
+      "ref_count": 41
+    },
+    {
+      "pid": "P045",
+      "title": "Trade-offs between machine learning and deep learning for mental illness detection on social media",
+      "year": "2025",
+      "journal": "Scientific Reports",
+      "pagerank": 0.014225,
+      "in_degree": 2,
+      "out_degree": 0,
+      "ref_count": 34
+    },
+    {
+      "pid": "P017",
+      "title": "Toward explainable AI (XAI) for mental health detection based on language behavior",
+      "year": "2023",
+      "journal": "Frontiers in Psychiatry",
+      "pagerank": 0.013753,
+      "in_degree": 2,
+      "out_degree": 0,
+      "ref_count": 76
+    },
+    {
+      "pid": "P015",
+      "title": "Harnessing Linguistic Markers for Early Mental Health Detection via Social Media",
+      "year": "2023",
+      "journal": "Proceedings 2023 International Conference on Advanced Computing and Communication Technologies Icacctech 2023",
+      "pagerank": 0.012336,
+      "in_degree": 1,
+      "out_degree": 0,
+      "ref_count": 16
+    },
+    {
+      "pid": "P032",
+      "title": "Enhancing Mental Health Detection via Machine Learning: A Sentiment Analysis Technique Utilizing Social Media Data",
+      "year": "2024",
+      "journal": "3rd International Conference on Advances in Computing Communication and Materials Icaccm 2024",
+      "pagerank": 0.012336,
+      "in_degree": 1,
+      "out_degree": 0,
+      "ref_count": 15
+    },
+    {
+      "pid": "P054",
+      "title": "Lightweight advanced deep-learning models for stress detection on social media",
+      "year": "2025",
+      "journal": "Engineering Applications of Artificial Intelligence",
+      "pagerank": 0.011391,
+      "in_degree": 2,
+      "out_degree": 6,
+      "ref_count": 49
+    },
+    {
+      "pid": "P034",
+      "title": "Predictive Insights into LGBTQ+ Minority Stress: A Transductive Exploration of Social Media Discourse",
+      "year": "2024",
+      "journal": "2024 IEEE 11th International Conference on Data Science and Advanced Analytics Dsaa 2024",
+      "pagerank": 0.010707,
+      "in_degree": 1,
+      "out_degree": 2,
+      "ref_count": 38
+    },
+    {
+      "pid": "P011",
+      "title": "Contrastive Learning of Stress-specific Word Embedding for Social Media based Stress Detection",
+      "year": "2023",
+      "journal": "Proceedings of the ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "pagerank": 0.009699,
+      "in_degree": 2,
+      "out_degree": 0,
+      "ref_count": 53
+    },
+    {
+      "pid": "P018",
+      "title": "Postgraduate psychological stress detection from social media using BERT-Fused model",
+      "year": "2024",
+      "journal": "Plos One",
+      "pagerank": 0.009502,
+      "in_degree": 1,
+      "out_degree": 1,
+      "ref_count": 49
+    }
+  ],
+  "top_cited_works": [
+    {
+      "ref_openalex_id": "W2963341956",
+      "ref_title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "ref_journal": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "times_cited_in_corpus": 21
+    },
+    {
+      "ref_openalex_id": "W4220883868",
+      "ref_title": "Stress detection using natural language processing and machine learning over social interactions",
+      "ref_journal": "Journal Of Big Data",
+      "times_cited_in_corpus": 19
+    },
+    {
+      "ref_openalex_id": "W2927148761",
+      "ref_title": "Detection of Depression-Related Posts in Reddit Social Media Forum",
+      "ref_journal": "IEEE Access",
+      "times_cited_in_corpus": 14
+    },
+    {
+      "ref_openalex_id": "W2987392802",
+      "ref_title": "Dreaddit: A Reddit Dataset for Stress Analysis in Social Media",
+      "ref_journal": "International Workshop on Health Text Mining and Information Analysis (LOUHI)",
+      "times_cited_in_corpus": 14
+    },
+    {
+      "ref_openalex_id": "W2965373594",
+      "ref_title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+      "ref_journal": "arXiv",
+      "times_cited_in_corpus": 14
+    },
+    {
+      "ref_openalex_id": "W2896457183",
+      "ref_title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "ref_journal": "arXiv",
+      "times_cited_in_corpus": 12
+    },
+    {
+      "ref_openalex_id": "W3013908145",
+      "ref_title": "Methods in predictive techniques for mental health status on social media: a critical review",
+      "ref_journal": "npj Digital Medicine",
+      "times_cited_in_corpus": 12
+    },
+    {
+      "ref_openalex_id": "W4223610593",
+      "ref_title": "Natural language processing applied to mental illness detection: a narrative review",
+      "ref_journal": "npj Digital Medicine",
+      "times_cited_in_corpus": 11
+    },
+    {
+      "ref_openalex_id": "W3043553083",
+      "ref_title": "A deep learning model for detecting mental illness from user content on social media",
+      "ref_journal": "Scientific Reports",
+      "times_cited_in_corpus": 11
+    },
+    {
+      "ref_openalex_id": "W2741216199",
+      "ref_title": "Detecting depression and mental illness on social media: an integrative review",
+      "ref_journal": "Current Opinion in Behavioral Sciences",
+      "times_cited_in_corpus": 10
+    },
+    {
+      "ref_openalex_id": "W4362554093",
+      "ref_title": "Machine Learning Driven Mental Stress Detection on Reddit Posts Using Natural Language Processing",
+      "ref_journal": "Human-Centric Intelligent Systems",
+      "times_cited_in_corpus": 10
+    },
+    {
+      "ref_openalex_id": "W2600145262",
+      "ref_title": "Detecting Stress Based on Social Interactions in Social Networks",
+      "ref_journal": "IEEE Transactions on Knowledge and Data Engineering",
+      "times_cited_in_corpus": 9
+    },
+    {
+      "ref_openalex_id": "W3209409148",
+      "ref_title": "MentalBERT: Publicly Available Pretrained Language Models for Mental Healthcare",
+      "ref_journal": "Language Resources and Evaluation Conference (LREC)",
+      "times_cited_in_corpus": 8
+    },
+    {
+      "ref_openalex_id": "W2250553926",
+      "ref_title": "Quantifying Mental Health Signals in Twitter",
+      "ref_journal": "Workshop on Computational Linguistics and Clinical Psychology (CLPsych)",
+      "times_cited_in_corpus": 8
+    },
+    {
+      "ref_openalex_id": "W2787560479",
+      "ref_title": "Deep Contextualized Word Representations",
+      "ref_journal": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "times_cited_in_corpus": 8
+    }
+  ],
+  "errors": []
+}

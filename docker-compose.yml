@@ -13,9 +13,10 @@ services:
     ports:
       - "9034:5000"
     environment:
-      - ALLOWED_DOMAIN=trunojoyo.ac.id
-      - MAX_PAGES=150
-      - MAX_DEPTH=3
-      - OPENALEX_MAILTO=230411100176@student.trunojoyo.ac.id
-      - SECRET_KEY=ganti-dengan-string-acak
+      - ALLOWED_DOMAIN=${ALLOWED_DOMAIN:-trunojoyo.ac.id}
+      - MAX_PAGES=${MAX_PAGES:-150}
+      - MAX_DEPTH=${MAX_DEPTH:-3}
+      - OPENALEX_MAILTO=${OPENALEX_MAILTO:-230411100176@student.trunojoyo.ac.id}
+      - SECRET_KEY=${SECRET_KEY:-ubah-di-file-env}
     restart: unless-stopped
+

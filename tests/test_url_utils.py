@@ -1,12 +1,11 @@
-"""Tests for crawler.url_utils module."""
-import pytest
-
+"""Tests for crawler.url_utils (normalization, resolution, safety)."""
 from crawler.url_utils import (
-    normalize_url,
-    resolve_relative_urls,
-    extract_domain,
+    get_extension,
     is_internal_url,
-    remove_tracking_params,
+    is_safe_url,
+    normalize_trailing_slash,
+    normalize_url,
+    resolve_url,
 )
 
 
@@ -16,11 +15,8 @@ class TestNormalizeUrl:
     def test_removes_fragment(self):
         assert normalize_url("https://trunojoyo.ac.id/page#section") == "https://trunojoyo.ac.id/page"
 
-    def test_removes_trailing_slash_consistently(self):
-        # Should add or remove trailing slash based on config
-        url1 = normalize_url("https://trunojoyo.ac.id/page/")
-        url2 = normalize_url("https://trunojoyo.ac.id/page")
-        assert url1 == url2
+    def test_lowercases_hostname(self):
+        assert normalize_url("https://TRUNOJOYO.AC.ID/Prodi") == "https://trunojoyo.ac.id/Prodi"
 
     def test_removes_tracking_params(self):
         assert normalize_url("https://trunojoyo.ac.id/page?utm_source=twitter&id=123") == "https://trunojoyo.ac.id/page?id=123"
@@ -31,66 +27,60 @@ class TestNormalizeUrl:
     def test_preserves_path(self):
         assert normalize_url("https://trunojoyo.ac.id/a/b/c.html") == "https://trunojoyo.ac.id/a/b/c.html"
 
+    def test_rejects_non_http_scheme(self):
+        assert normalize_url("mailto:info@trunojoyo.ac.id") is None
+        assert normalize_url("ftp://trunojoyo.ac.id/file") is None
 
-class TestResolveRelativeUrls:
+    def test_rejects_non_html_extension(self):
+        assert normalize_url("https://trunojoyo.ac.id/dokumen.pdf") is None
+        assert normalize_url("https://trunojoyo.ac.id/gambar.png") is None
+
+    def test_rejects_url_with_credentials(self):
+        assert normalize_url("https://user:pass@trunojoyo.ac.id/") is None
+
+    def test_resolves_relative_against_base(self):
+        assert normalize_url("../prodi", base_url="https://trunojoyo.ac.id/berita/") == "https://trunojoyo.ac.id/prodi"
+
+    def test_root_path_keeps_slash(self):
+        assert normalize_url("https://trunojoyo.ac.id") == "https://trunojoyo.ac.id/"
+
+
+class TestResolveUrl:
     """Test relative URL resolution."""
 
-    def test_relative_path(self):
-        base = "https://trunojoyo.ac.id/dir/page.html"
-        resolved = resolve_relative_urls(base, ["../other.html", "./sub.html", "/root"])
-        assert "https://trunojoyo.ac.id/other.html" in resolved
-        assert "https://trunojoyo.ac.id/dir/sub.html" in resolved
-        assert "https://trunojoyo.ac.id/root" in resolved
+    def test_absolute_target_unchanged(self):
+        assert resolve_url("https://trunojoyo.ac.id/a", "https://trunojoyo.ac.id/b/") == "https://trunojoyo.ac.id/a"
 
-    def test_absolute_url_unchanged(self):
-        base = "https://trunojoyo.ac.id/"
-        resolved = resolve_relative_urls(base, ["https://example.com/page"])
-        assert "https://example.com/page" in resolved
-
-    def test_empty_list(self):
-        assert resolve_relative_urls("https://trunojoyo.ac.id/", []) == []
+    def test_relative_target_resolved(self):
+        assert resolve_url("sub/hal", "https://trunojoyo.ac.id/berita/") == "https://trunojoyo.ac.id/berita/sub/hal"
 
 
-class TestExtractDomain:
-    """Test domain extraction from URL."""
-
-    def test_simple_domain(self):
-        assert extract_domain("https://trunojoyo.ac.id/page") == "trunojoyo.ac.id"
-
-    def test_subdomain(self):
-        assert extract_domain("https://www.trunojoyo.ac.id/page") == "www.trunojoyo.ac.id"
-
-    def test_with_port(self):
-        assert extract_domain("https://trunojoyo.ac.id:443/page") == "trunojoyo.ac.id"
-
-    def test_invalid_url(self):
-        assert extract_domain("not-a-url") is None
-
-
-class TestIsInternalUrl:
-    """Test internal URL detection."""
+class TestDomainChecks:
+    """Test internal/safe URL detection (allowed domain = trunojoyo.ac.id)."""
 
     def test_internal_url_accepted(self):
-        assert is_internal_url("https://trunojoyo.ac.id/page", "trunojoyo.ac.id") is True
-        assert is_internal_url("https://sub.trunojoyo.ac.id/page", "trunojoyo.ac.id") is True
+        assert is_internal_url("https://trunojoyo.ac.id/page") is True
+        assert is_internal_url("https://sub.trunojoyo.ac.id/page") is True
 
     def test_external_url_rejected(self):
-        assert is_internal_url("https://google.com/page", "trunojoyo.ac.id") is False
+        assert is_internal_url("https://google.com/page") is False
+        assert is_internal_url("https://trunojoyo.ac.id.evil.com/") is False
 
-    def test_different_scheme_same_domain(self):
-        assert is_internal_url("http://trunojoyo.ac.id/page", "trunojoyo.ac.id") is True
+    def test_safe_url_rejects_private_host(self):
+        assert is_safe_url("http://127.0.0.1/") is False
+        assert is_safe_url("http://localhost/") is False
+
+    def test_safe_url_accepts_public_allowed_host(self):
+        assert is_safe_url("https://trunojoyo.ac.id/") is True
 
 
-class TestRemoveTrackingParams:
-    """Test tracking parameter removal."""
+class TestHelpers:
+    """Test extension and trailing-slash helpers."""
 
-    def test_removes_utm_params(self):
-        url = "https://trunojoyo.ac.id/page?utm_source=twitter&utm_medium=social&id=123"
-        cleaned = remove_tracking_params(url)
-        assert "utm_" not in cleaned
-        assert "id=123" in cleaned
+    def test_get_extension(self):
+        assert get_extension("https://trunojoyo.ac.id/file.PDF") == "pdf"
+        assert get_extension("https://trunojoyo.ac.id/berita") == ""
 
-    def test_preserves_all_if_no_tracking(self):
-        url = "https://trunojoyo.ac.id/page?id=123&name=test"
-        cleaned = remove_tracking_params(url)
-        assert cleaned == url
+    def test_normalize_trailing_slash(self):
+        assert normalize_trailing_slash("https://trunojoyo.ac.id/") == "https://trunojoyo.ac.id/"
+        assert normalize_trailing_slash("https://trunojoyo.ac.id/berita/") == "https://trunojoyo.ac.id/berita"
