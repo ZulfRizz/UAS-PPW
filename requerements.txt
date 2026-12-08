@@ -1,0 +1,4 @@
+# Alias sesuai penamaan di instruksi tugas ("requerements.txt").
+# Daftar dependency sebenarnya ada di requirements.txt (standar pip).
+# Pemakaian: pip install -r requerements.txt
+-r requirements.txt
