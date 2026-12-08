@@ -85,6 +85,11 @@ docker build -t slr-pagerank:latest .
 docker build --build-arg BUILD_DATASET=0 -t slr-pagerank:latest .
 ```
 
+Saat build, `scripts/build_dataset.py --allow-fail` dijalankan di dalam image: hasil nyata 116 paper, 2.786 referensi, 69 sisi sitasi, 2.000 pasangan ko-sitasi (jurnal tertinggi arXiv, bobot 4.511). Kalau build dijalankan tanpa internet, tahap ini gagal dengan `WARNING` dan image tetap memakai `data/derived/*.csv` yang sudah di-commit.
+
+> Catatan: `networkx>=3.2` butuh `scipy` untuk PageRank (sudah ada di `requirements.txt`). Gunicorn sengaja dijalankan **1 worker + 8 thread** karena registry job crawl ada di memori proses; dengan 2 worker, polling status bisa mendarat di worker yang tidak punya job tersebut.
+
+
 ### 2. Jalankan via Docker Compose (port 9034)
 
 ```bash

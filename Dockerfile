@@ -39,7 +39,10 @@ EXPOSE 5000
 HEALTHCHECK --interval=30s --timeout=5s --start-period=25s --retries=3 \
   CMD curl -fsS http://localhost:5000/health || exit 1
 
-# gunicorn: 2 workers x 4 threads; timeout long enough for a 150-page crawl job
-# (the crawl itself runs in a background thread, not inside the request).
-CMD ["gunicorn", "--bind", "0.0.0.0:5000", "--workers", "2", "--threads", "4", \
+# gunicorn: 1 worker x 8 threads. The crawl job registry lives in process memory
+# (app/jobs.py), so multiple worker processes would split it and polling would
+# hit a worker that never saw the job. One worker + threads keeps it consistent.
+# timeout long enough for a 150-page crawl (the crawl itself runs in a
+# background thread, not inside the request).
+CMD ["gunicorn", "--bind", "0.0.0.0:5000", "--workers", "1", "--threads", "8", \
      "--timeout", "300", "--access-logfile", "-", "wsgi:app"]
