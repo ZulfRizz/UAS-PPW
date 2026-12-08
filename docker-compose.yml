@@ -1,0 +1,21 @@
+# Docker Compose — SLR Citation & Web PageRank
+# Port host dibedakan per mahasiswa: 9001, 9002, ... (punya saya: 9034)
+# Jalankan: docker compose up -d --build
+# Hentikan: docker compose down
+
+services:
+  slr-pagerank:
+    build:
+      context: .
+      args:
+        BUILD_DATASET: "1"
+    image: slr-pagerank:latest
+    ports:
+      - "9034:5000"
+    environment:
+      - ALLOWED_DOMAIN=trunojoyo.ac.id
+      - MAX_PAGES=150
+      - MAX_DEPTH=3
+      - OPENALEX_MAILTO=230411100176@student.trunojoyo.ac.id
+      - SECRET_KEY=ganti-dengan-string-acak
+    restart: unless-stopped

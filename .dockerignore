@@ -1,0 +1,14 @@
+.git
+.gitignore
+.venv
+venv
+__pycache__
+**/__pycache__
+.pytest_cache
+data/outputs
+data/cache
+*.log
+.env
+.vscode
+.idea
+tests

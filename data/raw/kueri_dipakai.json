@@ -1,0 +1,28 @@
+{
+  "tahun_mulai": 2021,
+  "tahun_akhir": 2026,
+  "scopus": "TITLE-ABS-KEY((\"stress detection\" OR \"stress level detection\" OR \"stress identification\" OR \"stress classification\" OR \"mental stress detection\" OR \"psychological stress\" OR \"mental health detection\") AND (\"social media\" OR Twitter OR \"X platform\" OR \"Twitter data\" OR \"social media text\" OR tweets OR microblogging) AND (\"IndoBERT\" OR \"Indonesian BERT\" OR BERT OR \"pre-trained language model\" OR transformer OR \"natural language processing\" OR NLP) AND (\"multi-label classification\" OR \"multilabel classification\" OR \"multi-class classification\" OR \"text classification\" OR \"deep learning\" OR \"machine learning\")) AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)",
+  "wos": "TS=(\"stress detection\" OR \"stress level detection\" OR \"stress identification\" OR \"stress classification\" OR \"mental stress detection\" OR \"psychological stress\") AND TS=(\"social media\" OR Twitter OR \"X platform\" OR \"Twitter data\" OR tweets OR microblogging) AND TS=(IndoBERT OR \"Indonesian BERT\" OR BERT OR \"pre-trained language model\" OR transformer OR \"natural language processing\" OR NLP) AND TS=(\"multi-label classification\" OR \"multilabel classification\" OR \"multi-class classification\" OR \"text classification\" OR \"deep learning\" OR \"machine learning\")",
+  "sciencedirect": [
+    {
+      "title": "\"stress detection\" OR \"stress classification\" OR \"mental stress detection\"",
+      "qs": "(\"social media\" OR Twitter OR tweets) AND (NLP OR BERT OR transformer OR \"text classification\")"
+    },
+    {
+      "title": "IndoBERT OR \"Indonesian BERT\" OR \"Indonesian language model\"",
+      "qs": "(Twitter OR tweets OR \"social media\") AND (classification OR \"mental health\" OR stress)"
+    },
+    {
+      "title": "\"multi-label classification\" OR \"multilabel classification\"",
+      "qs": "(\"social media\" OR Twitter OR tweets) AND (BERT OR transformer OR NLP OR \"deep learning\")"
+    },
+    {
+      "title": "\"mental health detection\" OR \"psychological stress\" OR \"mental health classification\"",
+      "qs": "(\"social media\" OR Twitter OR tweets) AND (NLP OR BERT OR \"machine learning\")"
+    },
+    {
+      "title": "Twitter OR \"social media\" OR tweets",
+      "qs": "(\"stress detection\" OR \"stress analysis\" OR \"stress classification\") AND (dataset OR \"text mining\" OR NLP)"
+    }
+  ]
+}

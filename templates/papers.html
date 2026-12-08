@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% block title %}Korpus Paper · SLR{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <div class="eyebrow">Halaman 1 · Korpus</div>
+  <h1>Korpus paper ({{ total|thousands }} dari {{ ds.paper_count|thousands }})</h1>
+  <p>Hasil crawl Scopus/WoS/ScienceDirect yang menjadi node pada graf sitasi. Klik judul untuk melihat daftar referensi paper tersebut.</p>
+</div>
+
+<div class="card">
+  <form method="get" action="{{ url_for('slr.papers') }}">
+    <div class="form-row">
+      <div class="field">
+        <label for="q">Cari (judul, penulis, jurnal, kata kunci, DOI)</label>
+        <input type="text" id="q" name="q" value="{{ query }}" placeholder="mis. BERT, stress, social media">
+      </div>
+      <div class="field">
+        <label for="year">Tahun</label>
+        <select id="year" name="year">
+          <option value="">Semua</option>
+          {% for y in years %}<option value="{{ y }}" {{ 'selected' if y == year }}>{{ y }}</option>{% endfor %}
+        </select>
+      </div>
+      <div class="field">
+        <label for="journal">Jurnal</label>
+        <select id="journal" name="journal">
+          <option value="">Semua</option>
+          {% for j in journals %}<option value="{{ j }}" {{ 'selected' if j == journal }}>{{ j|shorten(60) }}</option>{% endfor %}
+        </select>
+      </div>
+      <div class="field">
+        <label for="sort">Urutkan</label>
+        <select id="sort" name="sort">
+          <option value="pagerank" {{ 'selected' if sort == 'pagerank' }}>PageRank</option>
+          <option value="refs" {{ 'selected' if sort == 'refs' }}>Jumlah referensi</option>
+          <option value="year" {{ 'selected' if sort == 'year' }}>Tahun terbaru</option>
+          <option value="title" {{ 'selected' if sort == 'title' }}>Judul A–Z</option>
+        </select>
+      </div>
+    </div>
+    <button type="submit">Terapkan</button>
+    <a class="btn btn-ghost" href="{{ url_for('slr.papers') }}">Reset</a>
+  </form>
+</div>
+
+<div class="card">
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th><th>Judul</th><th class="num">Tahun</th><th>Jurnal</th>
+          <th class="num">Ref</th><th class="num">Disitir</th><th class="num">Menyitir</th><th class="num">PageRank</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in rows %}
+        <tr>
+          <td class="mono">{{ row.pid }}</td>
+          <td>
+            <a href="{{ url_for('slr.paper', pid=row.pid) }}">{{ row.title|shorten(110) }}</a>
+            {% if row.doi %}<br><span class="small muted mono">doi:{{ row.doi }}</span>{% endif %}
+          </td>
+          <td class="num">{{ row.year }}</td>
+          <td class="small">{{ row.journal|shorten(52) }}</td>
+          <td class="num">{{ row.ref_count }}</td>
+          <td class="num">{{ row.in_citations }}</td>
+          <td class="num">{{ row.out_citations }}</td>
+          <td class="num">{{ '%.5f'|format(row.pagerank|float) }}</td>
+        </tr>
+        {% else %}
+        <tr><td colspan="8" class="muted">Tidak ada paper yang cocok.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% if total > 500 %}<p class="caption">Menampilkan 500 baris pertama dari {{ total|thousands }} hasil. Persempit filter untuk melihat sisanya.</p>{% endif %}
+</div>
+{% endblock %}

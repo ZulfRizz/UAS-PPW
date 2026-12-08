@@ -1,0 +1,113 @@
+{% extends "base.html" %}
+{% block title %}{{ paper.pid }} · {{ paper.title|shorten(60) }}{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <div class="eyebrow">Paper {{ paper.pid }}</div>
+  <h1>{{ paper.title }}</h1>
+  <p>{{ paper.authors|default('—', true) }} · {{ paper.year }} · {{ paper.journal|default('—', true) }}</p>
+</div>
+
+<div class="grid two">
+  <div class="card">
+    <h2>Metadata</h2>
+    <div class="kv">
+      <dt>ID korpus</dt><dd class="mono">{{ paper.pid }}</dd>
+      <dt>DOI</dt>
+      <dd>{% if paper.doi %}<a class="mono" href="https://doi.org/{{ paper.doi }}" target="_blank" rel="noopener">{{ paper.doi }}</a>{% else %}<span class="muted">—</span>{% endif %}</dd>
+      <dt>Sumber database</dt><dd>{{ paper.source|default('—', true) }}</dd>
+      <dt>Jenis dokumen</dt><dd>{{ paper.doc_type|default('—', true) }}</dd>
+      <dt>Referensi diekstrak</dt><dd>{{ paper.ref_count }} karya</dd>
+      <dt>Disitir paper korpus</dt><dd>{{ paper.in_citations|default(0) }} · menyitir {{ paper.out_citations|default(0) }} paper korpus</dd>
+      <dt>PageRank</dt><dd>{{ '%.6f'|format(paper.pagerank|float) }}</dd>
+      <dt>Disitir di OpenAlex</dt><dd>{{ paper.cited_by_count|default(0) }}</dd>
+      <dt>Kata kunci</dt><dd>{{ paper.keywords|default('—', true)|shorten(300) }}</dd>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Abstrak</h2>
+    <p class="abstract">{{ paper.abstract|default('Abstrak tidak tersedia pada hasil crawl.', true) }}</p>
+  </div>
+</div>
+
+{% if cites or cited_by %}
+<div class="grid two">
+  {% if cites %}
+  <div class="card">
+    <h2>Menyitir paper korpus ini</h2>
+    <ul class="small">
+      {% for row in cites %}
+      <li><a href="{{ url_for('slr.paper', pid=row.pid) }}">{{ row.pid }} · {{ row.title|shorten(90) }}</a></li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+  {% if cited_by %}
+  <div class="card">
+    <h2>Disitir oleh paper korpus</h2>
+    <ul class="small">
+      {% for row in cited_by %}
+      <li><a href="{{ url_for('slr.paper', pid=row.pid) }}">{{ row.pid }} · {{ row.title|shorten(90) }}</a></li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+</div>
+{% endif %}
+
+{% if co_citations %}
+<div class="card">
+  <h2>Ko-sitasi paper ini dengan paper korpus lain</h2>
+  <p class="sub">Berapa kali paper ini dan paper lain disitir bersama oleh satu paper korpus.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Pasangan</th><th>Paper lain</th><th class="num">Frekuensi</th></tr></thead>
+      <tbody>
+        {% for row in co_citations %}
+        <tr>
+          <td class="mono">{{ row.pid_a }} — {{ row.pid_b }}</td>
+          <td>
+            {% set other = row.pid_b if row.pid_a == paper.pid else row.pid_a %}
+            {% set other_title = row.title_b if row.pid_a == paper.pid else row.title_a %}
+            <a href="{{ url_for('slr.paper', pid=other) }}">{{ other }} · {{ other_title|shorten(95) }}</a>
+          </td>
+          <td class="num">{{ row.count }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endif %}
+
+<div class="card">
+  <h2>Daftar referensi ({{ references|length }})</h2>
+  <p class="sub">Hasil ekstraksi <span class="mono">referenced_works</span> OpenAlex untuk DOI paper ini.</p>
+  {% if references %}
+  <div class="table-wrap scroll-y">
+    <table>
+      <thead><tr><th class="num">#</th><th>Judul karya yang disitir</th><th class="num">Tahun</th><th>Jurnal / sumber</th><th class="num">Disitir</th></tr></thead>
+      <tbody>
+        {% for ref in references %}
+        <tr>
+          <td class="num">{{ loop.index }}</td>
+          <td>
+            {% if ref.ref_doi %}<a href="https://doi.org/{{ ref.ref_doi }}" target="_blank" rel="noopener">{{ ref.ref_title|default('(tanpa judul)', true)|shorten(105) }}</a>
+            {% else %}{{ ref.ref_title|default('(tanpa judul)', true)|shorten(105) }}{% endif %}
+            {% if ref.ref_authors %}<br><span class="small muted">{{ ref.ref_authors|shorten(80) }}</span>{% endif %}
+          </td>
+          <td class="num">{{ ref.ref_year }}</td>
+          <td class="small">{{ ref.ref_journal|default('—', true)|shorten(52) }}</td>
+          <td class="num">{{ ref.ref_cited_by }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <p class="muted">Tidak ada referensi terdeteksi (DOI tidak ditemukan di OpenAlex).</p>
+  {% endif %}
+</div>
+
+<p><a href="{{ url_for('slr.papers') }}">← Kembali ke daftar korpus</a></p>
+{% endblock %}

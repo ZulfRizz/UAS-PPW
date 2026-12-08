@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Env / secrets
+.env
+*.local
+
+# Data yang dihasilkan ulang (jangan commit hasil crawl besar)
+data/outputs/*.csv
+data/outputs/*.json
+data/outputs/*.png
+data/cache/openalex/*.json
+data/cache/**/*.tmp
+
+# Dataset turunan tetap di-commit agar app bisa jalan tanpa internet.
+# Kalau tidak ingin di-commit, hapus komentar di bawah:
+# data/derived/*.csv
+# data/derived/*.json
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# tooling artifacts
+.github/modernize/

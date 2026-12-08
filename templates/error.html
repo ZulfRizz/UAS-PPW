@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}{{ code }} · SLR &amp; PageRank{% endblock %}
+
+{% block content %}
+<div class="card" style="text-align:center; padding:60px 20px;">
+  <div class="eyebrow">Error {{ code }}</div>
+  <h1 style="font-size:40px; margin:6px 0;">{{ message }}</h1>
+  <p class="muted">Periksa URL, atau kembali ke halaman utama.</p>
+  <p><a class="btn" href="{{ url_for('slr.index') }}">Ke halaman 1</a>
+     <a class="btn btn-ghost" href="{{ url_for('pagerank.index') }}">Ke halaman 2</a></p>
+</div>
+{% endblock %}

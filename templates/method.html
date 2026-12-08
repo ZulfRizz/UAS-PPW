@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block title %}Metodologi · SLR &amp; PageRank{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <div class="eyebrow">Dokumentasi</div>
+  <h1>Metodologi &amp; batasan</h1>
+  <p>Ringkas dan dapat diaudit: dari kueri pencarian sampai angka ko-sitasi yang tampil di halaman 1, dan dari seed URL sampai skor PageRank di halaman 2.</p>
+</div>
+
+<div class="card">
+  <h2>Halaman 1 — ekstraksi referensi, graf sitasi, ko-sitasi</h2>
+  <ol>
+    <li><strong>Korpus.</strong> <span class="mono">data/raw/papers.csv</span> = hasil crawl Scopus + Web of Science + ScienceDirect dengan kueri sendiri (lihat <span class="mono">data/raw/kueri_dipakai.json</span>), 2021–2026. Total {{ ds.paper_count }} paper.</li>
+    <li><strong>Ekstraksi referensi.</strong> Untuk setiap paper yang punya DOI, OpenAlex diminta field <span class="mono">referenced_works</span> (daftar karya yang disitir paper tersebut). Metadata setiap karya yang disitir (judul, tahun, jurnal, penulis) diambil per batch 50 ID. Cache: <span class="mono">data/cache/openalex/</span>.</li>
+    <li><strong>Graf sitasi.</strong> Node = paper korpus. Sisi berarah A → B jika daftar referensi A memuat paper korpus B (cocok lewat OpenAlex ID atau DOI).</li>
+    <li><strong>Ko-sitasi.</strong> Dua karya X dan Y <em>terko-sitasi</em> bila muncul bersama pada daftar referensi minimal satu paper korpus. Bobot = jumlah paper korpus yang menyitir keduanya.</li>
+    <li><strong>Agregasi per jurnal.</strong> Bobot ko-sitasi dijumlahkan per jurnal sumber karya yang disitir; jurnal dengan bobot total terbesar = ko-sitasi tertinggi. Pasangan dalam jurnal yang sama (<em>within</em>) dihitung sekali.</li>
+    <li><strong>PageRank korpus.</strong> PageRank (α = 0.85) dihitung pada graf sitasi korpus untuk melihat paper yang paling banyak disitir paper korpus lain.</li>
+  </ol>
+  <h3>Berkas hasil</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Berkas</th><th>Isi</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">data/derived/papers_enriched.csv</td><td>paper korpus + OpenAlex ID, jumlah referensi, sitasi masuk/keluar, PageRank</td></tr>
+        <tr><td class="mono">data/derived/references.csv</td><td>satu baris per (paper korpus → karya yang disitir)</td></tr>
+        <tr><td class="mono">data/derived/citation_edges.csv</td><td>sisi sitasi antar paper korpus</td></tr>
+        <tr><td class="mono">data/derived/cocitation_pairs.csv</td><td>pasangan karya terko-sitasi + frekuensi</td></tr>
+        <tr><td class="mono">data/derived/cocitation_journals.csv</td><td>peringkat ko-sitasi per jurnal</td></tr>
+        <tr><td class="mono">data/derived/cocitation_corpus.csv</td><td>ko-sitasi antar paper korpus sendiri</td></tr>
+        <tr><td class="mono">data/derived/summary.json</td><td>statistik, metrik graf, top list, kueri, log pencarian</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h3>Membangun ulang</h3>
+<pre class="mono">python scripts/build_dataset.py                # penuh, memakai cache
+python scripts/build_dataset.py --limit 10     # uji cepat
+python scripts/build_dataset.py --no-cache     # ambil ulang dari OpenAlex</pre>
+  <p class="small muted">
+    Tanpa koneksi internet, build memakai cache yang sudah ada. Di Docker, build dataset dijalankan
+    saat image dibuat (<span class="mono">RUN python scripts/build_dataset.py --allow-fail</span>).
+  </p>
+</div>
+
+<div class="card">
+  <h2>Halaman 2 — crawling website &amp; PageRank</h2>
+  <ol>
+    <li>Domain dibatasi <span class="mono">trunojoyo.ac.id</span> + subdomain valid; seed divalidasi, host internal/privat ditolak (anti-SSRF).</li>
+    <li>BFS dari seed, maksimum 150 halaman, kedalaman 3, delay 1 detik antar request, menghormati <span class="mono">robots.txt</span>.</li>
+    <li>Node = URL, sisi berarah = hyperlink. PageRank α = 0.85, toleransi 1e-6.</li>
+    <li>Crawl berjalan sebagai background job; browser memantau progres lewat <span class="mono">/pagerank/api/status/&lt;job_id&gt;</span>.</li>
+    <li>Ekspor: <span class="mono">pages.csv</span>, <span class="mono">edges.csv</span>, <span class="mono">pagerank.csv</span>, <span class="mono">crawl_metadata.json</span>.</li>
+  </ol>
+</div>
+
+<div class="card">
+  <h2>Batasan interpretasi</h2>
+  <ul class="small">
+    <li>Daftar referensi berasal dari OpenAlex; paper tanpa DOI atau tidak terindeks tidak punya daftar referensi, sehingga tidak menyumbang sisi sitasi.</li>
+    <li>Ko-sitasi mengukur kedekatan tematik menurut perilaku mengutip korpus ini saja, bukan kedekatan konsep secara absolut.</li>
+    <li>PageRank halaman web = kepentingan struktural dari pola tautan pada sampel crawl, bukan kualitas isi atau otoritas resmi.</li>
+    <li>Halaman <em>target-only</em> (hanya muncul sebagai tujuan tautan) tidak pernah di-fetch, jadi tidak punya skor konten.</li>
+  </ul>
+  {% if summary.errors %}
+  <h3>Catatan build ({{ summary.errors|length }})</h3>
+  <ul class="small muted">
+    {% for err in summary.errors[:20] %}<li class="mono">{{ err }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+  {% if summary.generated_at_utc %}
+  <p class="caption">Dataset dibangun: {{ summary.generated_at_utc }}</p>
+  {% endif %}
+</div>
+{% endblock %}

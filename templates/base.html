@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}SLR &amp; PageRank{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🕸️</text></svg>">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="{{ url_for('slr.index') }}">
+      <span class="brand-mark">PPW</span>
+      <span class="brand-text">
+        <strong>SLR Citation &amp; Web PageRank</strong>
+        <small>Analisis sitasi SLR · Web Crawling &amp; PageRank</small>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="{{ url_for('slr.index') }}" class="{{ 'active' if request.endpoint == 'slr.index' }}">1 · Sitasi &amp; Ko-sitasi</a>
+      <a href="{{ url_for('slr.papers') }}" class="{{ 'active' if request.endpoint in ['slr.papers', 'slr.paper'] }}">Korpus Paper</a>
+      <a href="{{ url_for('pagerank.index') }}" class="{{ 'active' if request.blueprint == 'pagerank' }}">2 · Web Crawling &amp; PageRank</a>
+      <a href="{{ url_for('slr.method') }}" class="{{ 'active' if request.endpoint == 'slr.method' }}">Metodologi</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  {% block content %}{% endblock %}
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>
+      Tugas Praktikum Pemrograman Web · Universitas Trunojoyo Madura ·
+      halaman 1 = hasil crawling paper (graf sitasi, ko-sitasi) · halaman 2 = crawling website &amp; PageRank.
+    </p>
+    <p class="muted">Data sitasi: OpenAlex referenced_works. PageRank bukan ukuran kualitas isi.</p>
+  </div>
+</footer>
+
+{% block scripts %}{% endblock %}
+</body>
+</html>

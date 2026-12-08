@@ -1,0 +1,131 @@
+{% extends "base.html" %}
+{% block title %}Halaman 2 · Web Crawling &amp; PageRank{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <div class="eyebrow">Halaman 2 · Web Crawling &amp; PageRank</div>
+  <h1>Website Crawler &amp; PageRank — trunojoyo.ac.id</h1>
+  <p>
+    Crawl BFS pada domain <strong>{{ allowed_domain }}</strong> dan subdomain valid, maksimum
+    <strong>{{ max_pages }}</strong> halaman, kedalaman <strong>{{ max_depth }}</strong>, delay 1 detik
+    antar request, menghormati <span class="mono">robots.txt</span>. Setiap URL = node, setiap hyperlink = sisi berarah.
+  </p>
+</div>
+
+<div class="card">
+  <h2>Jalankan crawling</h2>
+  <p class="sub">Bisa lebih dari satu seed (pisahkan dengan koma atau baris baru).</p>
+  <form id="crawl-form">
+    <div class="field">
+      <label for="seeds">Seed URL</label>
+      <textarea id="seeds" name="seeds">https://trunojoyo.ac.id/</textarea>
+    </div>
+    <div class="form-row">
+      <div class="field">
+        <label for="max_pages">Max pages (1–{{ max_pages }})</label>
+        <input type="number" id="max_pages" name="max_pages" min="1" max="{{ max_pages }}" value="{{ [50, max_pages]|min }}">
+      </div>
+      <div class="field">
+        <label for="max_depth">Max depth (0–{{ max_depth }})</label>
+        <input type="number" id="max_depth" name="max_depth" min="0" max="{{ max_depth }}" value="{{ max_depth }}">
+      </div>
+    </div>
+    <button type="submit" id="start-btn">Mulai crawling</button>
+    <span class="small muted">Estimasi: ±1 detik per halaman.</span>
+  </form>
+
+  <div id="job-box" style="display:none; margin-top:16px;">
+    <div class="notice info" id="job-status">Menyiapkan job…</div>
+    <div class="progress"><span id="job-bar"></span></div>
+    <p class="small mono" id="job-url"></p>
+  </div>
+  <div id="job-error"></div>
+</div>
+
+<div id="results" style="display:none;">
+  <div class="grid stats" id="metrics"></div>
+
+  <div class="card">
+    <div class="tabs" id="result-tabs">
+      <button class="active" data-tab="rank">Ranking</button>
+      <button data-tab="graph">Network</button>
+      <button data-tab="pages">Halaman &amp; Sisi</button>
+      <button data-tab="export">Ekspor</button>
+    </div>
+
+    <div class="tab-panel active" id="tab-rank">
+      <h2>Peringkat PageRank</h2>
+      <p class="sub">Skor PageRank (α = 0.85) pada graf hyperlink hasil crawl.</p>
+      <div class="figure"><img id="chart-rank" alt="Grafik PageRank"></div>
+      <div class="table-wrap scroll-y">
+        <table>
+          <thead><tr><th class="num">#</th><th>URL</th><th class="num">PageRank</th><th class="num">Depth</th><th>Status</th><th class="num">In</th><th class="num">Out</th></tr></thead>
+          <tbody id="ranking-body"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-graph">
+      <h2>Jaringan hyperlink</h2>
+      <p class="sub">Top N node menurut PageRank; ukuran &amp; warna = skor.</p>
+      <div class="form-row" style="max-width:280px">
+        <div class="field">
+          <label for="top_n">Top N node</label>
+          <select id="top_n">
+            <option value="20">20</option>
+            <option value="40" selected>40</option>
+            <option value="60">60</option>
+            <option value="100">100</option>
+          </select>
+        </div>
+      </div>
+      <div class="figure"><img id="chart-network" alt="Jaringan hyperlink"></div>
+    </div>
+
+    <div class="tab-panel" id="tab-pages">
+      <div class="grid two">
+        <div>
+          <h2>Halaman</h2>
+          <div class="table-wrap scroll-y">
+            <table>
+              <thead><tr><th>URL</th><th class="num">Depth</th><th class="num">Status</th><th class="num">Out</th></tr></thead>
+              <tbody id="pages-body"></tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <h2>Sisi (hyperlink)</h2>
+          <div class="table-wrap scroll-y">
+            <table>
+              <thead><tr><th>Sumber</th><th>Tujuan</th></tr></thead>
+              <tbody id="edges-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <p class="caption" id="edges-caption"></p>
+    </div>
+
+    <div class="tab-panel" id="tab-export">
+      <h2>Unduh hasil</h2>
+      <p class="sub">Berkas dihasilkan dari run ini dan disimpan di <span class="mono">data/outputs/</span>.</p>
+      <p id="export-links"></p>
+      <h2 style="margin-top:22px;">Metadata run</h2>
+      <pre class="mono small" id="metadata-box" style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:12px;overflow:auto;"></pre>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Catatan interpretasi</h2>
+  <p class="small muted">
+    PageRank menunjukkan kepentingan struktural halaman berdasarkan pola tautan pada sampel crawl,
+    bukan kualitas isi atau otoritas resmi. Halaman yang hanya muncul sebagai tujuan tautan tidak
+    pernah di-fetch (status <span class="mono">target_only</span>).
+  </p>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/pagerank.js') }}"></script>
+{% endblock %}

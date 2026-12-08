@@ -1,0 +1,225 @@
+{% extends "base.html" %}
+{% block title %}Halaman 1 · Graf Sitasi &amp; Ko-sitasi SLR{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <div class="eyebrow">Halaman 1 · Hasil crawling paper</div>
+  <h1>Graf Sitasi &amp; Analisis Ko-sitasi</h1>
+  <p>
+    Korpus SLR hasil pencarian sendiri (Scopus + Web of Science + ScienceDirect), lalu daftar referensi
+    setiap paper diekstrak dari OpenAlex (<span class="mono">referenced_works</span>). Dari situ dibangun
+    graf sitasi antar paper, pasangan ko-sitasi, dan peringkat jurnal berdasarkan ko-sitasi.
+  </p>
+</div>
+
+{% if missing %}
+  <div class="notice warn">
+    <strong>Dataset turunan belum dibangun.</strong>
+    Jalankan <span class="mono">python scripts/build_dataset.py</span> (butuh internet sekali; hasilnya
+    disimpan di <span class="mono">data/derived/</span>) lalu muat ulang halaman ini.
+    Di Docker, langkah ini sudah dijalankan otomatis saat image dibangun.
+  </div>
+{% else %}
+
+  <div class="grid stats">
+    <div class="stat"><div class="label">Paper korpus</div><div class="value">{{ stats.corpus_papers|default(ds.paper_count)|thousands }}</div><div class="hint">{{ stats.papers_with_doi|default(0)|thousands }} punya DOI</div></div>
+    <div class="stat"><div class="label">Baris referensi</div><div class="value">{{ stats.references_extracted|default(ds.reference_count)|thousands }}</div><div class="hint">diekstrak dari daftar pustaka</div></div>
+    <div class="stat"><div class="label">Karya unik disitir</div><div class="value">{{ stats.unique_referenced_works|default(0)|thousands }}</div><div class="hint">node pada graf sitasi</div></div>
+    <div class="stat"><div class="label">Sisi sitasi korpus</div><div class="value">{{ stats.citation_edges|default(0)|thousands }}</div><div class="hint">paper korpus → paper korpus</div></div>
+    <div class="stat"><div class="label">Pasangan ko-sitasi</div><div class="value">{{ stats.cocitation_pairs|default(0)|thousands }}</div><div class="hint">disitir bersama ≥ 1 paper</div></div>
+    <div class="stat"><div class="label">Jurnal tersitir</div><div class="value">{{ stats.cocitation_journal_rows|default(0)|thousands }}</div><div class="hint">sumber karya yang disitir</div></div>
+  </div>
+
+  {% if highest %}
+  <div class="card highlight">
+    <div class="eyebrow">Ko-sitasi tertinggi</div>
+    <div class="big">{{ highest.journal }}</div>
+    <div class="meta">
+      Total bobot ko-sitasi <strong>{{ highest.cocitation_weight|thousands }}</strong>
+      · {{ highest.journal_pairs|thousands }} pasangan jurnal
+      · {{ highest.unique_cited_works|thousands }} karya unik disitir
+      {% if highest.top_partner %}· partner terkuat: <strong>{{ highest.top_partner }}</strong> ({{ highest.top_partner_weight|thousands }}){% endif %}
+    </div>
+  </div>
+  {% endif %}
+
+  <div class="grid two">
+    <div class="card">
+      <h2>Peringkat jurnal berdasarkan ko-sitasi</h2>
+      <p class="sub">Bobot = jumlah pasangan karya yang disitir bersama, diagregasi per jurnal sumber.</p>
+      <div class="figure">
+        <img src="{{ url_for('slr.chart', name='journal-cocitation', top_n=15) }}" alt="Peringkat ko-sitasi jurnal">
+      </div>
+    </div>
+    <div class="card">
+      <h2>Graf sitasi antar paper korpus</h2>
+      <p class="sub">Ukuran &amp; warna node = PageRank pada graf sitasi (paper paling banyak disitir paper korpus lain).</p>
+      <div class="figure">
+        <img src="{{ url_for('slr.chart', name='citation-network', top_n=60) }}" alt="Graf sitasi">
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Tabel peringkat ko-sitasi jurnal</h2>
+    <p class="sub">Kolom <em>within</em> = bobot ko-sitasi antar karya di jurnal yang sama.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th class="num">#</th><th>Jurnal</th><th class="num">Bobot ko-sitasi</th>
+            <th class="num">Pasangan</th><th class="num">Karya unik</th>
+            <th class="num">Within</th><th>Partner terkuat</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in top_journals %}
+          <tr>
+            <td class="num rank">{{ loop.index }}</td>
+            <td>{{ row.journal }}</td>
+            <td class="num"><strong>{{ row.cocitation_weight|thousands }}</strong></td>
+            <td class="num">{{ row.journal_pairs|thousands }}</td>
+            <td class="num">{{ row.unique_cited_works|thousands }}</td>
+            <td class="num">{{ row.within_journal_weight|thousands }}</td>
+            <td class="small">{{ row.top_partner|default('—', true) }}{% if row.top_partner %} <span class="muted">({{ row.top_partner_weight|thousands }})</span>{% endif %}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="caption">
+      Unduh: <a href="{{ url_for('slr.export', name='cocitation-journals') }}">cocitation-journals.csv</a> ·
+      <a href="{{ url_for('slr.export', name='cocitation-pairs') }}">cocitation-pairs.csv</a> ·
+      <a href="{{ url_for('slr.export', name='references') }}">references.csv</a> ·
+      <a href="{{ url_for('slr.export', name='citation-edges') }}">citation-edges.csv</a> ·
+      <a href="{{ url_for('slr.export', name='papers') }}">papers_enriched.csv</a>
+    </p>
+  </div>
+
+  <div class="grid two">
+    <div class="card">
+      <h2>Matriks ko-sitasi antar jurnal</h2>
+      <p class="sub">12 jurnal teratas; sel = bobot pasangan karya yang disitir bersama.</p>
+      <div class="figure">
+        <img src="{{ url_for('slr.chart', name='journal-heatmap') }}" alt="Matriks ko-sitasi jurnal">
+      </div>
+    </div>
+    <div class="card">
+      <h2>Paper korpus paling berpengaruh (PageRank)</h2>
+      <p class="sub">PageRank dihitung pada graf sitasi korpus (damping factor 0.85).</p>
+      <div class="figure">
+        <img src="{{ url_for('slr.chart', name='top-papers', top_n=12) }}" alt="Top paper PageRank">
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Pasangan ko-sitasi terkuat</h2>
+    <p class="sub">Dua karya yang paling sering muncul bersama dalam daftar referensi paper korpus.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th class="num">#</th><th>Karya A</th><th>Karya B</th><th class="num">Frekuensi</th><th class="num">Paper pengutip</th></tr>
+        </thead>
+        <tbody>
+          {% for row in top_pairs %}
+          <tr>
+            <td class="num rank">{{ loop.index }}</td>
+            <td>
+              <span class="truncate" title="{{ row.ref_a_title }}">{{ row.ref_a_title|default('(tanpa judul)', true)|shorten(90) }}</span><br>
+              <span class="small muted">{{ row.ref_a_journal|default('—', true) }}</span>
+            </td>
+            <td>
+              <span class="truncate" title="{{ row.ref_b_title }}">{{ row.ref_b_title|default('(tanpa judul)', true)|shorten(90) }}</span><br>
+              <span class="small muted">{{ row.ref_b_journal|default('—', true) }}</span>
+            </td>
+            <td class="num"><strong>{{ row.count }}</strong></td>
+            <td class="num">{{ row.citing_papers }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="grid two">
+    <div class="card">
+      <h2>Top paper korpus (PageRank)</h2>
+      <div class="table-wrap scroll-y">
+        <table>
+          <thead><tr><th class="num">#</th><th>Paper</th><th class="num">PR</th><th class="num">Disitir</th></tr></thead>
+          <tbody>
+            {% for row in top_papers %}
+            <tr>
+              <td class="num rank">{{ loop.index }}</td>
+              <td>
+                <a href="{{ url_for('slr.paper', pid=row.pid) }}">{{ row.title|shorten(95) }}</a><br>
+                <span class="small muted">{{ row.pid }} · {{ row.year }} · {{ row.journal|shorten(48) }}</span>
+              </td>
+              <td class="num">{{ '%.4f'|format(row.pagerank|float) }}</td>
+              <td class="num">{{ row.in_citations }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      <p class="caption"><a href="{{ url_for('slr.papers') }}">Lihat semua paper korpus →</a></p>
+    </div>
+
+    <div class="card">
+      <h2>Karya yang paling sering disitir korpus</h2>
+      <div class="table-wrap scroll-y">
+        <table>
+          <thead><tr><th class="num">#</th><th>Karya</th><th class="num">Disitir</th></tr></thead>
+          <tbody>
+            {% for row in top_cited %}
+            <tr>
+              <td class="num rank">{{ loop.index }}</td>
+              <td>
+                {{ row.ref_title|default('(tanpa judul)', true)|shorten(95) }}<br>
+                <span class="small muted">{{ row.ref_journal|default('—', true)|shorten(52) }}</span>
+              </td>
+              <td class="num">{{ row.times_cited_in_corpus }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Metrik graf</h2>
+    <div class="kv">
+      <dt>Node / sisi</dt><dd>{{ metrics.nodes|default(0) }} / {{ metrics.edges|default(0) }}</dd>
+      <dt>Density</dt><dd>{{ metrics.density|default(0) }}</dd>
+      <dt>Rata-rata derajat</dt><dd>{{ metrics.avg_degree|default(0) }}</dd>
+      <dt>Komponen lemah / kuat</dt><dd>{{ metrics.weak_components|default(0) }} / {{ metrics.strong_components|default(0) }}</dd>
+      <dt>Komponen terbesar</dt><dd>{{ metrics.largest_weak_component|default(0) }} (weak) · {{ metrics.largest_strong_component|default(0) }} (strong)</dd>
+      <dt>Node terisolasi</dt><dd>{{ metrics.isolated_nodes|default(0) }}</dd>
+      <dt>Resiprokal</dt><dd>{{ metrics.reciprocity|default(0) }}</dd>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Korpus &amp; kueri</h2>
+    <p class="sub">Diambil dari run pencarian sebelumnya (2021–2026).</p>
+    <div class="kv">
+      <dt>Jumlah hasil per database</dt>
+      <dd>
+        {% for row in dataset_info.search_log %}
+          <div>{{ row.database }}: {{ row.jumlah_hasil }} hasil ({{ row.tahun }}){% if row.catatan %} — {{ row.catatan }}{% endif %}</div>
+        {% else %}<span class="muted">tidak ada log</span>{% endfor %}
+      </dd>
+      <dt>Kueri Scopus</dt>
+      <dd class="mono small">{{ dataset_info.query.scopus|shorten(600) }}</dd>
+      <dt>Rentang tahun</dt>
+      <dd>{{ dataset_info.query.tahun_mulai|default('2021') }}–{{ dataset_info.query.tahun_akhir|default('2026') }}</dd>
+      <dt>Distribusi tahun</dt>
+      <dd><img src="{{ url_for('slr.chart', name='year-distribution') }}" alt="Distribusi tahun" style="max-width:420px;border:1px solid #e2e8f0;border-radius:10px"></dd>
+    </div>
+    <p class="caption"><a href="{{ url_for('slr.method') }}">Detail metodologi &amp; batasan →</a></p>
+  </div>
+
+{% endif %}
+{% endblock %}
