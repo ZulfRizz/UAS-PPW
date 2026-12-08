@@ -75,58 +75,6 @@ Jika `data/derived/` belum ada, halaman 1 tetap terbuka dan menampilkan instruks
 
 ---
 
-## Docker
-
-### 1. Build image
-
-```bash
-docker build -t slr-pagerank:latest .
-# lewati build dataset (pakai CSV yang sudah ada di repo):
-docker build --build-arg BUILD_DATASET=0 -t slr-pagerank:latest .
-```
-
-Saat build, `scripts/build_dataset.py --allow-fail` dijalankan di dalam image: hasil nyata 116 paper, 2.786 referensi, 69 sisi sitasi, 2.000 pasangan ko-sitasi (jurnal tertinggi arXiv, bobot 4.511). Kalau build dijalankan tanpa internet, tahap ini gagal dengan `WARNING` dan image tetap memakai `data/derived/*.csv` yang sudah di-commit.
-
-> Catatan: `networkx>=3.2` butuh `scipy` untuk PageRank (sudah ada di `requirements.txt`). Gunicorn sengaja dijalankan **1 worker + 8 thread** karena registry job crawl ada di memori proses; dengan 2 worker, polling status bisa mendarat di worker yang tidak punya job tersebut.
-
-
-### 2. Jalankan via Docker Compose (port 9034)
-
-```bash
-docker compose up -d --build
-docker compose ps
-docker compose logs -f
-docker compose down
-```
-
-Akses:
-
-- Halaman 1: <http://localhost:9034/>
-- Halaman 2: <http://localhost:9034/pagerank/>
-- Health: <http://localhost:9034/health>
-
-### 3. Tanpa Compose
-
-```bash
-docker run -d --name slr-pagerank -p 9034:5000 slr-pagerank:latest
-```
-
-### Pembagian port host (9001 dst.)
-
-Port **kiri** di `docker-compose.yml` (`"9034:5000"`) dibedakan per mahasiswa:
-
-| Mahasiswa | Port host |
-|---|---|
-| 1 | 9001 |
-| 2 | 9002 |
-| 3 | 9003 |
-| … | … |
-| 33 | 9033 |
-| **34 (saya)** | **9034** |
-
-Ganti angka kiri saja; port container tetap `5000`. Baris `container_name` tidak dipakai, jadi Compose membuat nama otomatis (`slr-pagerank-<service>-1`) dan tidak bentrok saat banyak project jalan di satu server.
-
----
 
 ## Endpoint
 

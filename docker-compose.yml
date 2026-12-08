@@ -11,7 +11,7 @@ services:
         BUILD_DATASET: "1"
     image: slr-pagerank:latest
     ports:
-      - "9034:5000"
+      - "9035:5000"
     environment:
       - ALLOWED_DOMAIN=${ALLOWED_DOMAIN:-trunojoyo.ac.id}
       - MAX_PAGES=${MAX_PAGES:-150}
